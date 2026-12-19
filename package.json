@@ -1,0 +1,52 @@
+{
+  "name": "template",
+  "version": "1.0.0",
+  "description": "",
+  "main": "gulpfile.js",
+  "type": "module",
+  "scripts": {
+    "dev": "gulp dev",
+    "build": "gulp build --build",
+    "deploy": "./deploy.sh"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@prettier/plugin-pug": "^3.1.0",
+    "browser-sync": "latest",
+    "del": "latest",
+    "gulp": "4.0.2",
+    "gulp-autoprefixer": "latest",
+    "gulp-clean-css": "latest",
+    "gulp-group-css-media-queries": "latest",
+    "gulp-if": "latest",
+    "gulp-imagemin": "latest",
+    "gulp-newer": "latest",
+    "gulp-notify": "latest",
+    "gulp-plumber": "^1.2.1",
+    "gulp-postcss": "^10.0.0",
+    "gulp-pug": "latest",
+    "gulp-rename": "latest",
+    "gulp-replace": "latest",
+    "gulp-rigger": "^0.5.8",
+    "gulp-sass": "1.79.0",
+    "gulp-svg-sprite": "latest",
+    "gulp-version-number": "latest",
+    "gulp-webp": "^5.0.0",
+    "gulp-webpcss": "latest",
+    "postcss-csso": "^6.0.1",
+    "postcss-import": "^16.1.0",
+    "postcss-media-minmax": "^5.0.0",
+    "prettier": "^3.3.3",
+    "sass": "latest",
+    "stylelint": "^16.9.0",
+    "stylelint-config-standard": "^36.0.1",
+    "stylelint-config-standard-scss": "^13.1.0",
+    "webp-converter": "2.2.3",
+    "webpack": "latest",
+    "webpack-stream": "latest"
+  },
+  "browserslist": [
+    "last 3 version",
+    "> 1%"
+  ]
+}

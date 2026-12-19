@@ -1,0 +1,76 @@
+.homeAbout {
+  padding-bottom: 3.2rem;
+  &__title {
+    padding-bottom: 0.8rem;
+    overflow: hidden;
+    color: var(--onBack, #2e1f22);
+    text-overflow: ellipsis;
+    @include font-h2;
+
+    @include breakpoint($sm-bp) {
+      padding-block: 3.2rem 0;
+    }
+  }
+
+  &__expand {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+
+    @include breakpoint($sm-bp) {
+      gap: 0.6rem;
+    }
+
+    &_btn.text {
+      margin-top: 1.2rem;
+      display: none;
+      text-transform: none;
+      font: normal 500 1.4rem/143% 'Nunito';
+
+      @include breakpoint($sm-bp) {
+        display: inline-flex;
+      }
+
+      & .icon-wrap {
+        transition: all 300ms ease-in-out;
+      }
+
+      &:hover .icon-wrap {
+        color: var(--onPrimary, #d8bfae);
+        transform: scale(1, -1);
+      }
+    }
+  }
+
+  &__wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+    color: var(--onBack, #2e1f22);
+    transition: all 400ms ease-in-out;
+
+    @include breakpoint($sm-bp) {
+      gap: 0.6rem;
+    }
+
+    & .expand-wrapper {
+      grid-template-rows: 1fr;
+      @include breakpoint($sm-bp) {
+        grid-template-rows: 0fr;
+      }
+    }
+
+    & p {
+      padding-inline: 11rem;
+      @include font-primary-1;
+
+      @include breakpoint($sm-bp) {
+        padding-inline: 0;
+      }
+
+      & b {
+        @include font-secondary-1;
+      }
+    }
+  }
+}

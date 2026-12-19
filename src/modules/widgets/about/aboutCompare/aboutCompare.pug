@@ -1,0 +1,145 @@
+section.about-compare
+  .about-compare__wrap.wrapper
+    h2.about-compare__title ЛАНЧВИЛЬ в сравнении: ключевые преимущества
+    .table__wrap(data-simplebar, data-simplebar-auto-hide)
+      .table__insert_wrap
+        table.table
+          thead
+            tr
+              th Параметр
+              th Обычные&nbsp;готовые&nbsp;блюда
+                br
+                | (срок до 3-х дней)
+              th
+                | Замороженные
+                br
+                | полуфабрикаты
+              th
+                .table__header_brand
+                  +img-lazy("table__header_brand_logo", "assets/images/logo.webp", "")
+                  +img-lazy("table__header_brand_product_1", "assets/images/products/Lanchvil_kurinie_golyashki_face.webp", "")
+                  +img-lazy("table__header_brand_product_2", "assets/images/products/Lanchvil_farsh_s_ovoshami_face.webp", "")
+          tbody
+            // Готовность к употреблению
+            tr
+              td.table__param_cell.highlight Готовность к употреблению
+              td
+                .table__cell
+                  +sprite("table__cell_yes_icon", "check")
+                  span Да
+              td
+                .table__cell
+                  +sprite("table__cell_no_icon", "cross")
+                  span Нужно готовить
+              td
+                .table__cell.table__cell_primary
+                  +sprite("table__cell_yes_icon", "check")
+                  span Да
+            // Срок хранения
+            tr
+              td.table__param_cell Срок хранения
+              td
+                .table__cell
+                  +sprite("table__cell_no_icon", "cross")
+                  span До 3-х дней.
+              td
+                .table__cell
+                  +sprite("table__cell_yes_icon", "check")
+                  span До 6 месяцев.
+                .table__cell
+                  +sprite("table__cell_no_icon", "cross")
+                  span Но требуется постоянного замораживания.
+              td
+                .table__cell.table__cell_primary
+                  +sprite("table__cell_yes_icon", "check")
+                  span До 30 дней в холодильнике без заморозки и консервантов.
+            // Способ хранения
+            tr
+              td.table__param_cell.highlight Способ хранения
+              td
+                .table__cell
+                  +sprite("table__cell_yes_icon", "check")
+                  span Обычный холодильник (0–5°C).
+              td
+                .table__cell
+                  +sprite("table__cell_no_icon", "cross")
+                  span Морозильная камера (-18°C).
+              td
+                .table__cell.table__cell_primary
+                  +sprite("table__cell_yes_icon", "check")
+                  span Обычный холодильник (0–5°C).
+            // Натуральный состав
+            tr
+              td.table__param_cell Натуральный состав
+              td
+                .table__cell
+                  +sprite("table__cell_no_icon", "cross")
+                  span Часто содержат консерванты и менее качественные компоненты.
+              td
+                .table__cell
+                  +sprite("table__cell_no_icon", "cross")
+                  span Часто добавлены стабилизаторы.
+              td
+                .table__cell.table__cell_primary
+                  +sprite("table__cell_yes_icon", "check")
+                  span Натуральные ингредиенты с сохранением питательных свойств благодаря бережной пастеризации и вакуумной упаковке.
+            // Вкус и текстура
+            tr
+              td.table__param_cell.highlight Вкус и текстура
+              td
+                .table__cell
+                  +sprite("table__cell_no_icon", "cross")
+                  span Меняется через 1-2 дня.
+              td
+                .table__cell
+                  +sprite("table__cell_no_icon", "cross")
+                  span После разморозки теряет структуру.
+              td
+                .table__cell.table__cell_primary
+                  +sprite("table__cell_yes_icon", "check")
+                  span Сохраняет аутентичный, насыщенный и ресторанный вкус, усиленный авторскими специями.
+            // Удобство хранения
+            tr
+              td.table__param_cell Удобство хранения
+              td
+                .table__cell
+                  +sprite("table__cell_no_icon", "cross")
+                  span Нужно покупать каждые 2-3 дня.
+              td
+                .table__cell
+                  +sprite("table__cell_no_icon", "cross")
+                  span Требует место в морозилке.
+              td
+                .table__cell.table__cell_primary
+                  +sprite("table__cell_yes_icon", "check")
+                  span Разогрев за 2 минуты – никаких хлопот с размораживанием.
+            // Скорость приготовления
+            tr
+              td.table__param_cell.highlight Скорость приготовления
+              td
+                .table__cell
+                  +sprite("table__cell_yes_icon", "check")
+                  span Разогреть за 2 минуты.
+              td
+                .table__cell
+                  +sprite("table__cell_no_icon", "cross")
+                  span Готовить 10-30 минут.
+              td
+                .table__cell.table__cell_primary
+                  +sprite("table__cell_yes_icon", "check")
+                  span Обычный холодильник (0–5°C).
+            // Универсальность
+            tr
+              td.table__param_cell Универсальность
+              td
+                .table__cell
+                  +sprite("table__cell_no_icon", "cross")
+                  span Обычно потребляются как есть.
+              td
+                .table__cell
+                  +sprite("table__cell_no_icon", "cross")
+                  span Используются преимущественно в стандартных блюдах, универсальность ограничена из-за особенностей хранения.
+              td
+                .table__cell.table__cell_primary
+                  +sprite("table__cell_yes_icon", "check")
+                  span Идеальны как самостоятельное блюдо, как дополнение к гарнирам или как ингредиент для приготовления других блюд.

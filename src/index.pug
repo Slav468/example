@@ -1,0 +1,35 @@
+extends /modules/layouts/base
+
+block meta
+  - var seotitle = 'Главная';
+  - var seodescription = 'Описание страницы';
+  - var seokeywords = '';
+
+block head
+  link(rel='preload', href='assets/images/promo/back.jpg', as='image', fetchpriority='high')
+
+
+block scripts
+  script.
+    document.addEventListener('readystatechange', () => {
+      if (document.readyState === 'interactive') {
+        document.body.classList.add(`promo_${Math.floor(Math.random() * 6) + 1}`);
+      }
+    });
+
+block header
+  include /modules/widgets/header/header-main
+  include /modules/widgets/header-mobile/header-mobile
+
+block main
+  include /modules/widgets/home/promo/promo
+  include /modules/widgets/home/homeAbout/homeAbout
+  include /modules/widgets/home/homeSlider/homeSlider
+  include /modules/widgets/home/feature/feature
+  include /modules/widgets/home/advantages/advantages
+  include /modules/widgets/home/examples/examples
+  include /modules/widgets/form/form
+
+block footer
+  include /modules/widgets/footer/footer
+  include /modules/widgets/cookies/cookies

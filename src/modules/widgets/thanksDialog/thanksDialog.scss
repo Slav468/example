@@ -1,0 +1,32 @@
+.dialog-thanks {
+  &.dialog-thanks.dialog-thanks {
+    margin-bottom: 8rem;
+    width: 80%;
+    max-width: 129.9rem;
+
+    @include breakpoint($sm-bp) {
+      width: 95%;
+      margin-bottom: 1rem;
+    }
+  }
+
+  & .dialog__wrap {
+    max-width: 129.9rem;
+    width: 100%;
+    padding: 1.6rem 3rem;
+
+    aspect-ratio: auto;
+  }
+
+  & .dialog__content {
+    & h2 {
+      margin-bottom: 0.8rem;
+      @include font-h2;
+    }
+  }
+
+  & .dialog__close {
+    top: 0.8rem;
+    right: 0.8rem;
+  }
+}

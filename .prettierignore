@@ -1,0 +1,14 @@
+dist
+node_modules
+.gitignore
+.github
+.eslintignore
+.husky
+.nvmrc
+.prettierignore
+LICENSE
+*.md
+pnpm-lock.yaml
+package-lock.json
+
+./src/scss/base/_libraries.scss

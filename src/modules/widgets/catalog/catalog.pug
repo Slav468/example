@@ -1,0 +1,78 @@
+section.catalog.main-pd-top
+  .catalog__wrap.wrapper
+    .catalog__header
+      h1.catalog__title Каталог
+      p.catalog__text
+        | Открой для себя разнообразие готовый блюд
+        b  ЛАНЧВИЛЬ
+        | — вкусных, сытных и удобных в приготовлении. Просто разогрейте за пару минут и наслаждайтесь.
+    .catalog__filter(data-simplebar, data-simplebar-auto-hide)
+      .catalog__filter_wrap
+        a.catalog__filter_item.active(href="/")
+          img.catalog__filter_item_back(loading="eager", decoding="async", src="assets/images/buttons/button_light.webp", alt="")
+          img.catalog__filter_item_hover(loading="eager", decoding="async", src="assets/images/buttons/button_hover.webp", alt="")
+          img.catalog__filter_item_active(loading="eager", decoding="async", src="assets/images/buttons/buttondark2.webp", alt="")
+          span.catalog__filter_item_label Все сразу
+        a.catalog__filter_item(href="/")
+          img.catalog__filter_item_back(loading="eager", decoding="async", src="assets/images/buttons/button_light.webp", alt="")
+          img.catalog__filter_item_hover(loading="eager", decoding="async", src="assets/images/buttons/button_hover.webp", alt="")
+          img.catalog__filter_item_active(loading="eager", decoding="async", src="assets/images/buttons/buttondark2.webp", alt="")
+          span.catalog__filter_item_label Блюда из курицы
+        a.catalog__filter_item(href="/")
+          img.catalog__filter_item_back(loading="eager", decoding="async", src="assets/images/buttons/button_light.webp", alt="")
+          img.catalog__filter_item_hover(loading="eager", decoding="async", src="assets/images/buttons/button_hover.webp", alt="")
+          img.catalog__filter_item_active(loading="eager", decoding="async", src="assets/images/buttons/buttondark2.webp", alt="")
+          span.catalog__filter_item_label Готовый фарш
+        a.catalog__filter_item(href="/")
+          img.catalog__filter_item_back(loading="eager", decoding="async", src="assets/images/buttons/button_light.webp", alt="")
+          img.catalog__filter_item_hover(loading="eager", decoding="async", src="assets/images/buttons/button_hover.webp", alt="")
+          img.catalog__filter_item_active(loading="eager", decoding="async", src="assets/images/buttons/buttondark2.webp", alt="")
+          span.catalog__filter_item_label Готовые гарниры
+        a.catalog__filter_item(href="/")
+          img.catalog__filter_item_back(loading="eager", decoding="async", src="assets/images/buttons/button_light.webp", alt="")
+          img.catalog__filter_item_hover(loading="eager", decoding="async", src="assets/images/buttons/button_hover.webp", alt="")
+          img.catalog__filter_item_active(loading="eager", decoding="async", src="assets/images/buttons/buttondark2.webp", alt="")
+          span.catalog__filter_item_label Блюда из индейки
+    .catalog__list
+      a.catalog__card(href="/")
+        .catalog__card_preview
+          +img("catalog__card_preview_img", "assets/images/products/Lanchvil_farsh_s_lukom_face.webp", "")
+          +img("catalog__card_preview_hover", "assets/images/dishes/farsh_lukom.webp", "")
+        .catalog__card_label
+          .catalog__card_name Фарш готовый
+          .catalog__card_desc с луком и специями
+      a.catalog__card(href="/")
+        .catalog__card_preview
+          +img("catalog__card_preview_img", "assets/images/products/Lanchvil_farsh_s_ovoshami_face.webp", "")
+          +img("catalog__card_preview_hover", "assets/images/dishes/farsh_ovoshi.webp", "")
+        .catalog__card_label
+          .catalog__card_name Фарш готовый
+          .catalog__card_desc с овощами и специями
+      a.catalog__card(href="/")
+        .catalog__card_preview
+          +img("catalog__card_preview_img", "assets/images/products/Lanchvil_farsh_v_tomate_face.webp", "")
+          +img("catalog__card_preview_hover", "assets/images/dishes/farsh_tomatom.webp", "")
+        .catalog__card_label
+          .catalog__card_name Фарш готовый
+          .catalog__card_desc в томатном соусе
+      a.catalog__card(href="/")
+        .catalog__card_preview
+          +img("catalog__card_preview_img", "assets/images/products/Lanchvil_kurinie_golyashki_face.webp", "")
+          +img("catalog__card_preview_hover", "assets/images/dishes/golyashki.webp", "")
+        .catalog__card_label
+          .catalog__card_name Куриные голяшки
+          .catalog__card_desc в томатном соусе
+      a.catalog__card(href="/")
+        .catalog__card_preview
+          +img("catalog__card_preview_img", "assets/images/products/Lanchvil_kurinie_okorochka_face.webp", "")
+          +img("catalog__card_preview_hover", "assets/images/dishes/okorochka.webp", "")
+        .catalog__card_label
+          .catalog__card_name Куриные окорочка
+          .catalog__card_desc запеченные в специях
+      a.catalog__card(href="/")
+        .catalog__card_preview
+          +img("catalog__card_preview_img", "assets/images/products/Lanchvil_file_indeiki_face.webp", "")
+          +img("catalog__card_preview_hover", "assets/images/dishes/indeika.webp", "")
+        .catalog__card_label
+          .catalog__card_name Филе индейки
+          .catalog__card_desc в томатном соусе

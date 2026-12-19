@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <title>В разработке</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="format-detection" content="telephone=no">
+    <link rel="icon" href="assets/images/favicon.ico" sizes="32x32">
+    <link rel="icon" href="assets/images/favicon-icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+    <link rel="preload" href="assets/fonts/Neucha-Regular.woff2" as="font" type="font/woff2" fetchpriority="high" crossorigin>
+    <link rel="preload" href="assets/fonts/Nunito-ExtraBold.woff2" type="font/woff2" as="font" fetchpriority="high" crossorigin>
+    <link rel="preload" href="assets/fonts/Nunito-Medium.woff2" type="font/woff2" as="font" fetchpriority="high" crossorigin>
+    <!--link(-->
+    <!--  rel='preload',-->
+    <!--  href='assets/fonts/Nunito-VariableFont.woff2',-->
+    <!--  type='font/woff2',-->
+    <!--  as='font',-->
+    <!--  fetchpriority='high',-->
+    <!--  crossorigin-->
+    <!--)-->
+    <link rel="preload" href="css/style.css" as="style" fetchpriority="high">
+    <!--link(rel='preload', href='js/app.js', as='script', fetchpriority='high')-->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/swiper.min.css">
+    <script defer src="https://api-maps.yandex.ru/2.1/?apikey=вашAPI-ключ&amp;lang=ru_RU" type="text/javascript"></script>
+    <script defer src="js/gsap.js"></script>
+    <script defer src="js/gsapScroll.js"></script>
+    <script defer src="js/simplebar.js"></script>
+    <script defer src="js/swiper.js"></script>
+    <script defer src="js/app.js"></script>
+    <noscript>
+      <style type="text/css">
+        .simplebar-content-wrapper {
+          scrollbar-width: auto;
+          -ms-overflow-style: auto;
+        }
+        
+        .simplebar-content-wrapper::-webkit-scrollbar,
+        .simplebar-hide-scrollbar::-webkit-scrollbar {
+          display: initial;
+          width: initial;
+          height: initial;
+        }
+        
+      </style>
+    </noscript>
+  </head>
+  <body><a class="visually-hidden" href="#main">Перейти к контенту</a>
+    <!--Шапка-->
+    <!--Основная часть-->
+    <main id="main">
+      <div class="indev">
+        <div class="indev__logo"><img loading="eager" decoding="async" src="assets/images/logo.webp" alt="Ланчвиль - мир занятых гурманов"></div>
+        <div class="indev__content">
+          <div class="indev__info">
+            <div class="indev__info_text">
+              <h1>ЛАНЧВИЛЬ СКОРО НАКРОЕТ<br>ДЛЯ ВАС СТОЛ!</h1>
+              <p>
+                Мы готовим для вас удобный сайт, а пока вы можете познакомиться с нашим брендом и ассортиментом.
+                Ланчвиль — это готовые блюда ресторанного качества, которые всегда под рукой. Разогрейте за пару минут и наслаждайтесь!
+              </p>
+              <p>Уже сейчас можно узнать больше о продукте и возможностях сотрудничества — скачайте презентацию или свяжитесь с нами<br class="mob">по телефону:<br><b><a href="tel+78005004893">8-800-500-48-93</a>.</b></p>
+            </div><a class="btn tertiary" href="" download="price_lunchvil.pdf" target="_blank">СКАЧАТЬ ПРЕЗЕНТАЦИЮ
+              <div class="btn-icon">
+                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M24 24V28H8V24H6V28C6 28.5304 6.21071 29.0391 6.58579 29.4142C6.96086 29.7893 7.46957 30 8 30H24C24.5304 30 25.0391 29.7893 25.4142 29.4142C25.7893 29.0391 26 28.5304 26 28V24H24Z" fill="currentcolor"></path>
+                  <path d="M21 21L19.586 19.586L17 22.172V14H15V22.172L12.414 19.586L11 21L16 26L21 21ZM28 4V2H22V12H24V8H27V6H24V4H28ZM17 12H13V2H17C17.7954 2.00079 18.558 2.31712 19.1204 2.87956C19.6829 3.44199 19.9992 4.20459 20 5V9C19.9992 9.79541 19.6829 10.558 19.1204 11.1204C18.558 11.6829 17.7954 11.9992 17 12ZM15 10H17C17.2652 10 17.5196 9.89464 17.7071 9.70711C17.8946 9.51957 18 9.26522 18 9V5C18 4.73478 17.8946 4.48043 17.7071 4.29289C17.5196 4.10536 17.2652 4 17 4H15V10ZM9 2H4V12H6V9H9C9.53019 8.99921 10.0384 8.78824 10.4133 8.41334C10.7882 8.03844 10.9992 7.53019 11 7V4C11 3.46957 10.7893 2.96086 10.4142 2.58579C10.0391 2.21071 9.53043 2 9 2ZM6 7V4H9L9.001 7H6Z" fill="currentcolor"></path>
+                </svg>
+              </div></a>
+          </div>
+              <div class="indev__image"><img loading="eager" decoding="sync" src="assets/images/indev.webp" alt="Филе индейки в томатном соусе"></div>
+        </div>
+      </div>
+    </main>
+    <!--Подвал-->
+    <!--Модальные окна-->
+    <dialog class="dialog dialog-form" id="form" aria-labelledby="dialog-form-title">
+      <div class="dialog__wrap">
+        <div class="dialog__title">
+          <button class="dialog__close btn text" data-dialog-close="form"><span class="icon-wrap dialog__close_icon">
+                  <svg>
+                    <use href="assets/images/icons/sprites.svg#close"></use>
+                  </svg></span>
+          </button>
+        </div>
+        <div class="dialog__content">
+          <div class="form__form_wrap">
+            <h2 class="form__title" id="dialog-form-title">Оставьте запрос</h2>
+            <p class="form__text">Оставьте запрос, и мы вышлем вам актуальный прайс-лист, а также ответим на все вопросы по сотрудничеству!</p>
+            <form class="form__form">
+              <label class="input__wrap form__input"><span class="label">Имя</span>
+                <input class="input" type="text" name="name" autocomplete="name" aria-describedby="name-hint">
+                <p class="error" id="name-hint">Обязательное поле для заполнения</p>
+              </label>
+              <label class="input__wrap form__input"><span class="label">Телефон</span>
+                <input class="input" type="tel" name="phone" autocomplete="tel" aria-describedby="tel-hint">
+                <p class="error" id="tel-hint">Пожалуйста, проверьте правильность введённого номера телефона</p>
+              </label>
+              <div class="form__msg">
+                <label class="textarea__wrap"><span class="label">Сообщение</span>
+                  <textarea class="textarea form__textarea" name="msg" spellcheck="true"></textarea>
+                </label>
+                <button class="btn primary form__submit" type="submit">Отправить<span class="icon-wrap form__submit_icon btn-icon">
+                        <svg>
+                          <use href="assets/images/icons/sprites.svg#arrow"></use>
+                        </svg></span>
+                </button>
+              </div>
+              <p class="form__policy">Нажимая на кнопку отправить вы соглашаетесь с<a class="form__policy_link" href="/"> Политикой обработки данных.</a></p>
+            </form>
+          </div>
+              <div class="form__img"><img loading="lazy" decoding="async" src="assets/images/form.webp" alt=""></div>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="dialog dialog-form" id="form-2" aria-labelledby="dialog-form-title">
+      <div class="dialog__wrap">
+        <div class="dialog__title">
+          <button class="dialog__close btn text" data-dialog-close="form-2"><span class="icon-wrap dialog__close_icon">
+                  <svg>
+                    <use href="assets/images/icons/sprites.svg#close"></use>
+                  </svg></span>
+          </button>
+        </div>
+        <div class="dialog__content">
+          <div class="form__form_wrap">
+            <h2 class="form__title" id="dialog-form-title">Оставьте запрос2</h2>
+            <p class="form__text">Оставьте запрос, и мы вышлем вам актуальный прайс-лист, а также ответим на все вопросы по сотрудничеству!</p>
+            <form class="form__form">
+              <label class="input__wrap form__input"><span class="label">Имя</span>
+                <input class="input" type="text" name="name" autocomplete="name" aria-describedby="name-hint">
+                <p class="error" id="name-hint">Обязательное поле для заполнения</p>
+              </label>
+              <label class="input__wrap form__input"><span class="label">Телефон</span>
+                <input class="input" type="tel" name="phone" autocomplete="tel" aria-describedby="tel-hint">
+                <p class="error" id="tel-hint">Пожалуйста, проверьте правильность введённого номера телефона</p>
+              </label>
+              <div class="form__msg">
+                <label class="textarea__wrap"><span class="label">Сообщение</span>
+                  <textarea class="textarea form__textarea" name="msg" spellcheck="true"></textarea>
+                </label>
+                <button class="btn primary form__submit" type="submit">Отправить<span class="icon-wrap form__submit_icon btn-icon">
+                        <svg>
+                          <use href="assets/images/icons/sprites.svg#arrow"></use>
+                        </svg></span>
+                </button>
+              </div>
+              <p class="form__policy">Нажимая на кнопку отправить вы соглашаетесь с<a class="form__policy_link" href="/"> Политикой обработки данных.</a></p>
+            </form>
+          </div>
+              <div class="form__img"><img loading="lazy" decoding="async" src="assets/images/form.webp" alt=""></div>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="dialog dialog-thanks" id="thanks" aria-labelledby="dialog-thanks-title">
+      <div class="dialog__wrap">
+        <div class="dialog__title">
+          <button class="dialog__close btn text" data-dialog-close="thanks"><span class="icon-wrap dialog__close_icon">
+                  <svg>
+                    <use href="assets/images/icons/sprites.svg#close"></use>
+                  </svg></span>
+          </button>
+        </div>
+        <div class="dialog__content">
+          <h2 id="dialog-thanks-title">Спасибо за сообщение!</h2>
+          <p>Мы всё получили и уже готовим для вас ответ — быстро, как любим мы и вы. Ожидайте, скоро свяжемся!</p>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>

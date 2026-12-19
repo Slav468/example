@@ -1,0 +1,27 @@
+section.form
+  .form__wrap.wrapper
+    .form__form_wrap
+      h2.form__title Станьте нашим партнером
+      p.form__text
+        | Оставьте Ваши контакты и мы обязательно свяжемся с Вами, чтобы предложить лучшие условия сотрудничества с брендом
+        b  ЛАНЧВИЛЬ.
+      form.form__form
+        label.input__wrap.form__input
+          span.label Имя
+          input.input(type="text" name="name" autocomplete="name" aria-describedby="name-hint")
+          span.error(id="name-hint") Обязательное поле для заполнения
+        label.input__wrap.form__input
+          span.label Телефон
+          input.input(type="tel" name="phone" autocomplete="tel" aria-describedby="tel-hint")
+          span.error(id="tel-hint") Пожалуйста, проверьте правильность введённого номера телефона
+        .form__msg
+          label.textarea__wrap
+            span.label Сообщение
+            textarea.textarea.form__textarea(name="msg" spellcheck="true")
+          button.btn.primary.form__submit(type="submit")
+            | Отправить
+            +sprite("form__submit_icon btn-icon", "arrow")
+        p.form__policy
+          | Нажимая на кнопку отправить вы соглашаетесь с
+          a.form__policy_link(href="/")  Политикой обработки данных.
+    +img-lazy("form__img", "assets/images/form.webp", "")

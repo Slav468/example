@@ -1,0 +1,24 @@
+dialog.product-dialog(id="productDialog", aria-labelledby="dialog-product-title")
+  .product-dialog__wrap
+    button.product-dialog__close.btn.text(data-product-dialog-close="productDialog")
+      +sprite('dialog__close_icon', 'close')
+    .swiper.product-dialog__slider
+      .swiper-wrapper
+        .swiper-slide
+          .video
+            a.video__link(href="https://rutube.ru/play/embed/c6cc4d620b1d4338901770a44b3e82f4/" data-src="https://rutube.ru/play/embed/c6cc4d620b1d4338901770a44b3e82f4/" target="_blank")
+              +img-lazy("product-dialog__video_img", "assets/images/product/video_preview.webp", "")
+            button(class="video__button", aria-label="Запустить видео")
+              +icon("product-info__gallery_video_play", "assets/images/icons/play.svg#icon")
+        .swiper-slide
+          +img-lazy("product-dialog__video_img", "assets/images/product/gallery_photo.webp", "")
+        .swiper-slide
+          +img-lazy("product-dialog__video_img", "assets/images/product/gallery_photo.webp", "")
+      .product-dialog__controls
+        .product-dialog__btn.prev
+          svg
+            use(href='assets/images/icons/sprites.svg#arrow')
+        .product-dialog__btn.next
+          svg
+            use(href='assets/images/icons/sprites.svg#arrow')
+    h2.dialog__title_text(id="dialog-product-title") куриные голяшки

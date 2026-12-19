@@ -1,0 +1,18 @@
+dialog.product-preview-dialog(id="productPreviewDialog", aria-labelledby="dialog-preview-title")
+  .product-preview-dialog__wrap
+    button.product-preview-dialog__close.btn.text(data-preview-dialog-close="productPreviewDialog")
+      +sprite('dialog__close_icon', 'close')
+    .swiper.product-preview-dialog__slider
+      .swiper-wrapper
+        .swiper-slide
+          +img-lazy("product-preview__img_1", "assets/images/products/Lanchvil_farsh_s_ovoshami_face.webp", "")
+        .swiper-slide
+          +img-lazy("product-preview__img_2", "assets/images/products/Lanchvil_farsh_s_ovoshami_back.webp", "")
+      .product-preview-dialog__controls
+        .product-preview-dialog__btn.prev
+          svg
+            use(href='assets/images/icons/sprites.svg#arrow')
+        .product-preview-dialog__btn.next
+          svg
+            use(href='assets/images/icons/sprites.svg#arrow')
+    h2.dialog__title_text(id="dialog-preview-title") куриные голяшки

@@ -1,0 +1,77 @@
+.dialog {
+  margin: auto;
+  border: none;
+  background: transparent;
+  box-shadow:
+    12px 10px 30px 0px rgba(74, 32, 32, 0.16),
+    7px 6px 10px 0px rgba(74, 32, 32, 0.25);
+
+  @include breakpoint($sm-bp) {
+    padding: 0rem;
+  }
+
+  &[open] {
+    display: block;
+    border-radius: 1.4rem;
+    background: var(--white, #fff);
+  }
+
+  &::backdrop {
+    background-color: rgb(0 0 0 / 50%);
+  }
+
+  &__wrap {
+    position: relative;
+    max-width: 120.4rem;
+    padding: 6.1rem 4.8rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+    border: 0.1rem solid var(--onPrimary, #d8bfae);
+    background: var(--back, #fff5e3);
+
+    @include breakpoint($md-bp) {
+      padding: 2.8rem 0.8rem 2.4rem;
+      aspect-ratio: 359/444;
+    }
+  }
+
+  & h2 {
+    @include font-h6;
+  }
+
+  &__close {
+    position: absolute;
+    top: 3.3rem;
+    right: 3.3rem;
+    min-width: fit-content;
+    padding: 0;
+    border: none;
+    outline: none;
+
+    &_icon.dialog__close_icon.dialog__close_icon {
+      width: 2rem;
+      height: 2rem;
+
+      @include breakpoint($sm-bp) {
+        width: 1.8rem;
+        height: 1.8rem;
+      }
+
+      & svg {
+        stroke: var(--Primary);
+      }
+    }
+
+    @include breakpoint($sm-bp) {
+      top: 0.5rem;
+      right: 0.5rem;
+    }
+  }
+
+  &__content {
+    & p {
+      @include font-primary-1;
+    }
+  }
+}

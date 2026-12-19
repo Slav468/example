@@ -1,0 +1,14 @@
+.cookies
+  .cookies__content
+    +img-lazy("cookies__img", "assets/images/cookies.webp", "")
+    .cookies__text_wrap
+      +img-lazy("cookies__img_m", "assets/images/cookies.webp", "")
+      .cookies__title Обработка Cookie файлов
+      .cookies__text Продолжая использование данного веб-сайта, вы даете согласие на обработку файлов «Cookie» с целью повышения качества восприятия информации.
+  button.cookies__btn.btn-img(type="button")
+    img.cookies__btn_img.btn-img__back(loading="lazy", decoding="async", src="assets/images/buttons/buttondark.webp", alt="")
+    img.cookies__btn_img_hover.btn-img__hover(loading="lazy", decoding="async", src="assets/images/buttons/buttondark_hover.webp", alt="")
+    img.cookies__btn_icon(loading="lazy", decoding="async", src="assets/images/icons/cookies.svg", alt="")
+    span.btn-img__label Принять
+  button.cookies__close(type="button")
+    +sprite("cookies__close_icon", "close")

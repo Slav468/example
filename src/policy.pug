@@ -1,0 +1,19 @@
+extends /modules/layouts/base
+
+block meta
+  - var seotitle = 'Не найдена';
+  - var seodescription = 'Описание страницы';
+  - var seokeywords = '';
+
+block head
+  //link(rel='preload', href='assets/images/promo/back.jpg', as='image', fetchpriority='high')
+
+block header
+  include /modules/widgets/header/header
+  include /modules/widgets/header-mobile/header-mobile
+
+block main
+  include /modules/widgets/policy/policy
+
+block footer
+  include /modules/widgets/footer/footer

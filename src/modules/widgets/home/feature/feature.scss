@@ -1,0 +1,130 @@
+.feature {
+  position: relative;
+  overflow: hidden;
+  &__wrap {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 7.2rem;
+    padding-bottom: 24rem;
+
+    @include breakpoint($md-bp) {
+      gap: 3.8rem;
+      padding-bottom: 14rem;
+    }
+  }
+
+  &__title {
+    margin-top: 8.8rem;
+    width: 60rem;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    overflow: hidden;
+    color: var(--onBack, #2e1f22);
+    text-overflow: ellipsis;
+    @include font-h2;
+
+    &.feature__title {
+      @include breakpoint($md-bp) {
+        margin-top: 6.5rem;
+        width: 90%;
+        font-size: 2.8rem;
+      }
+
+      @include breakpoint($sm-bp) {
+        width: 100%;
+      }
+    }
+  }
+
+  &__img {
+    display: flex;
+    gap: 8.5rem;
+
+    @include breakpoint($md-bp) {
+      display: none;
+    }
+
+    &_1 {
+      margin-left: 4rem;
+      width: 30.0355rem;
+      height: 20.1238rem;
+      transform: rotate(-2deg);
+      flex-shrink: 0;
+      aspect-ratio: 300.36/201.24;
+      box-shadow:
+        11px 13px 15px 0px rgba(74, 32, 32, 0.45),
+        8px 4px 6px 0px rgba(74, 32, 32, 0.18);
+    }
+
+    &_2 {
+      margin-top: 3.77rem;
+      width: 30.0355rem;
+      height: 20.1238rem;
+      transform: rotate(-7deg);
+      flex-shrink: 0;
+      aspect-ratio: 300.35/201.24;
+      box-shadow:
+        11px 13px 15px 0px rgba(74, 32, 32, 0.45),
+        8px 4px 6px 0px rgba(74, 32, 32, 0.18);
+    }
+  }
+
+  &__text {
+    padding-left: 11rem;
+    max-width: 75rem;
+
+    @include breakpoint($md-bp) {
+      padding-left: 0;
+      width: 60%;
+    }
+  }
+
+  &__family {
+    position: absolute;
+    bottom: -10rem;
+    right: -20rem;
+    width: 65rem;
+    aspect-ratio: 539/898;
+
+    @include breakpoint($md-bp) {
+      width: 28rem;
+      bottom: -7rem;
+      right: -7rem;
+    }
+
+    @include breakpoint($sm-bp) {
+      bottom: -5;
+    }
+  }
+
+  &__leaf {
+    position: absolute;
+    bottom: 6.5rem;
+    left: -14rem;
+
+    width: 14.1198rem;
+    height: 15.9154rem;
+    transform: rotate(49.532deg);
+    flex-shrink: 0;
+
+    @include breakpoint($md-bp) {
+      width: 6.7rem;
+      height: 6.8rem;
+      bottom: 5rem;
+      left: 1rem;
+    }
+
+    @include breakpoint($sm-bp) {
+      bottom: 0;
+    }
+  }
+
+  &__line {
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+  }
+}

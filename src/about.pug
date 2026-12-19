@@ -1,0 +1,22 @@
+extends /modules/layouts/base
+
+block meta
+  - var seotitle = 'Каталог';
+  - var seodescription = 'Описание страницы';
+  - var seokeywords = '';
+
+block head
+  //link(rel='preload', href='assets/images/promo/back.jpg', as='image', fetchpriority='high')
+
+block header
+  include /modules/widgets/header/header
+  include /modules/widgets/header-mobile/header-mobile
+
+block main
+  include /modules/widgets/about/aboutInfo/aboutInfo
+  include /modules/widgets/about/aboutCompare/aboutCompare
+  include /modules/widgets/presentation/presentation
+  include /modules/widgets/form/form
+
+block footer
+  include /modules/widgets/footer/footer

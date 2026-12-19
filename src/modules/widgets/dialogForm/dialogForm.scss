@@ -1,0 +1,54 @@
+.dialog-form {
+  & .dialog__wrap {
+    padding: 6.1rem 0 6.1rem 4.8rem;
+    max-width: 140.4rem;
+
+    @include breakpoint($md-bp) {
+      padding: 6.1rem 4.8rem;
+      aspect-ratio: 359/244;
+    }
+
+    @include breakpoint($sm-bp) {
+      padding: 1.8rem 0.8rem 2.4rem;
+    }
+  }
+
+  .dialog__content {
+    display: flex;
+    gap: 1.1rem;
+    overflow-x: hidden;
+  }
+
+  & .form__form_wrap {
+    min-width: 45%;
+    max-width: 55%;
+
+    @include breakpoint($md-bp) {
+      min-width: 100%;
+      max-width: 100%;
+    }
+  }
+
+  & .form__title {
+    margin-top: 4rem;
+    @include font-h2;
+
+    @include breakpoint($md-bp) {
+      margin-top: 0rem;
+    }
+
+    &.form__title {
+      line-height: 110%;
+    }
+  }
+
+  & .form__img {
+    min-width: 35%;
+    height: fit-content;
+    aspect-ratio: 522/476;
+
+    @include breakpoint($md-bp) {
+      display: none;
+    }
+  }
+}

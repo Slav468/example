@@ -1,0 +1,214 @@
+.footer {
+  position: relative;
+  margin-top: 10.5rem;
+  background: var(--onBack, #2e1f22);
+
+  @include breakpoint($sm-bp) {
+    margin-top: 4.1rem;
+  }
+
+  & a:hover {
+    color: var(--back, #fff5e3);
+  }
+
+  &__wrap {
+    display: flex;
+    padding-block: 8.2rem 8.5rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7rem;
+    color: var(--onPrimary, #d8bfae);
+    @include breakpoint($md-bp) {
+      padding-block: 4.8rem;
+      gap: 3.2rem;
+    }
+  }
+
+  &__row_1,
+  &__row_2,
+  &__row_3 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    @include breakpoint($md-bp) {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 3.2rem;
+    }
+  }
+
+  &__row_3 {
+    align-items: flex-end;
+    @include breakpoint($md-bp) {
+      align-items: flex-start;
+    }
+  }
+
+  &__logo {
+    width: 18rem;
+    height: 5.4rem;
+  }
+
+  &__nav {
+    padding-left: 8rem;
+
+    @include breakpoint($md-bp) {
+      padding: 0;
+    }
+    &_list {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 3.2rem;
+      list-style-type: none;
+
+      @include breakpoint($sm-bp) {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.6rem;
+      }
+    }
+
+    &_item,
+    &_link {
+      color: var(--onPrimary, #d8bfae);
+      text-align: center;
+      text-decoration: none;
+      @include font-primary-2;
+    }
+  }
+
+  &__phone {
+    display: flex;
+    gap: 1.6rem;
+    align-items: center;
+    color: var(--onPrimary, #d8bfae);
+    text-decoration: none;
+    @include font-h5;
+
+    &_wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.8rem;
+    }
+    &_icon {
+      width: 2.4rem;
+      height: 2.4rem;
+    }
+
+    &_text {
+      color: var(--back, #fff5e3);
+      @include font-primary-3;
+    }
+  }
+
+  &__policy {
+    &_wrap {
+      display: flex;
+      flex-direction: column;
+      @include font-footnite-1;
+    }
+  }
+
+  &__address {
+    padding-right: 7rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    &_icon {
+      min-width: 1.56rem;
+      width: 1.56rem;
+      height: 2.6rem;
+    }
+
+    &_text {
+      max-width: 38.1rem;
+      @include font-footnite-2;
+    }
+  }
+
+  &__yuridik {
+    display: flex;
+    gap: 1rem;
+    & p {
+      color: var(--back, #fff5e3);
+      white-space: nowrap;
+      @include font-footnite-3;
+    }
+  }
+
+  &__rights {
+    color: var(--back, #fff5e3);
+    @include font-footnite-3;
+  }
+
+  &__develop {
+    display: flex;
+    align-items: flex-end;
+    gap: 1.6rem;
+    @include font-footnite-2;
+
+    &_img {
+      width: 18rem;
+
+      @include breakpoint($md-bp) {
+        width: 13.4rem;
+      }
+    }
+  }
+
+  &__collaboration {
+    @include breakpoint($md-bp) {
+      order: -1;
+    }
+  }
+
+  &__leaf {
+    width: 9.799rem;
+    aspect-ratio: 101/231;
+    position: absolute;
+    top: -10rem;
+    right: 0;
+    filter: drop-shadow(12px 12px 5px rgba(0, 0, 0, 1));
+
+    @include breakpoint($md-bp) {
+      width: 5.2139rem;
+      top: -4rem;
+    }
+
+    & img {
+      object-fit: fill;
+    }
+  }
+
+  &__line {
+    width: 100%;
+
+    @include breakpoint($sm-bp) {
+      width: 1920px;
+      height: 3rem;
+    }
+
+    &_wrap {
+      width: 100%;
+      position: absolute;
+      top: -2.1rem;
+      left: 0;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      background: transparent;
+      border: none;
+      color: transparent;
+
+      @include breakpoint($md-bp) {
+        top: -1rem;
+      }
+    }
+  }
+}

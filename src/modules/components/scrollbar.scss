@@ -1,0 +1,32 @@
+.scrollbar {
+  position: relative;
+  width: 20rem;
+  height: 0.6rem;
+  margin: 2.4rem auto 0;
+  background: #e9d6c4;
+  border-radius: 0.3rem;
+  cursor: pointer;
+
+  &-line {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+  }
+
+  &-handle {
+    position: absolute;
+    top: 0;
+    width: 5rem;
+    height: 0.6rem;
+    background: #d8bfae;
+    border-radius: 0.6rem;
+    cursor: grab;
+    transition: transform 0.2s ease;
+  }
+
+  &-handle:active {
+    cursor: grabbing;
+  }
+}

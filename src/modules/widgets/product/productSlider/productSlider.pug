@@ -1,0 +1,54 @@
+section.product-slider
+  .product-slider__wrap.wrapper
+    h2.product-slider__title Всегда под рукой — быстро, вкусно, удобно!
+  .product-slider__slider.slider__products.swiper
+    .swiper-wrapper
+      a.catalog__card.swiper-slide(href="/")
+        .catalog__card_preview
+          +img("catalog__card_preview_img", "assets/images/products/Lanchvil_farsh_s_lukom_face.webp", "")
+          +img("catalog__card_preview_hover", "assets/images/dishes/farsh_lukom.webp", "")
+        .catalog__card_label
+          .catalog__card_name Фарш готовый
+          .catalog__card_desc с луком и специями
+      a.catalog__card.swiper-slide(href="/")
+        .catalog__card_preview
+          +img("catalog__card_preview_img", "assets/images/products/Lanchvil_farsh_s_ovoshami_face.webp", "")
+          +img("catalog__card_preview_hover", "assets/images/dishes/farsh_ovoshi.webp", "")
+        .catalog__card_label
+          .catalog__card_name Фарш готовый
+          .catalog__card_desc с овощами и специями
+      a.catalog__card.swiper-slide(href="/")
+        .catalog__card_preview
+          +img("catalog__card_preview_img", "assets/images/products/Lanchvil_farsh_v_tomate_face.webp", "")
+          +img("catalog__card_preview_hover", "assets/images/dishes/farsh_tomatom.webp", "")
+        .catalog__card_label
+          .catalog__card_name Фарш готовый
+          .catalog__card_desc в томатном соусе
+      a.catalog__card.swiper-slide(href="/")
+        .catalog__card_preview
+          +img("catalog__card_preview_img", "assets/images/products/Lanchvil_kurinie_golyashki_face.webp", "")
+          +img("catalog__card_preview_hover", "assets/images/dishes/golyashki.webp", "")
+        .catalog__card_label
+          .catalog__card_name Куриные голяшки
+          .catalog__card_desc в томатном соусе
+      a.catalog__card.swiper-slide(href="/")
+        .catalog__card_preview
+          +img("catalog__card_preview_img", "assets/images/products/Lanchvil_kurinie_okorochka_face.webp", "")
+          +img("catalog__card_preview_hover", "assets/images/dishes/okorochka.webp", "")
+        .catalog__card_label
+          .catalog__card_name Куриные окорочка
+          .catalog__card_desc запеченные в специях
+      a.catalog__card.swiper-slide(href="/")
+        .catalog__card_preview
+          +img("catalog__card_preview_img", "assets/images/products/Lanchvil_file_indeiki_face.webp", "")
+          +img("catalog__card_preview_hover", "assets/images/dishes/indeika.webp", "")
+        .catalog__card_label
+          .catalog__card_name Филе индейки
+          .catalog__card_desc в томатном соусе
+    .homeSlider__controls.slider__default_controls
+      .slider-btn.prev
+        svg
+          use(href='assets/images/icons/sprites.svg#arrow')
+      .slider-btn.next
+        svg
+          use(href='assets/images/icons/sprites.svg#arrow')

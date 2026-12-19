@@ -1,0 +1,100 @@
+doctype html
+html(lang='ru')
+  head
+    block meta
+      - var seotitle = '';
+      - var seodescription = '';
+      - var seokeywords = '';
+
+    meta(charset='UTF-8')
+    title= seotitle
+    meta(name='description', content=seodescription)
+    meta(name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no")
+    meta(name='format-detection', content='telephone=no')
+    link(rel="icon" href="assets/images/favicon.ico" sizes="32x32")
+    link(rel="icon" href="assets/images/favicon-icon.svg" type="image/svg+xml")
+    link(rel="apple-touch-icon" href="assets/images/apple-touch-icon.png")
+
+    link(
+      rel='preload',
+      href='assets/fonts/Neucha-Regular.woff2',
+      as='font',
+      type='font/woff2',
+      fetchpriority='high',
+      crossorigin
+    )
+    link(
+      rel='preload',
+      href='assets/fonts/Nunito-ExtraBold.woff2',
+      type='font/woff2',
+      as='font',
+      fetchpriority='high',
+      crossorigin
+    )
+    link(
+      rel='preload',
+      href='assets/fonts/Nunito-Medium.woff2',
+      type='font/woff2',
+      as='font',
+      fetchpriority='high',
+      crossorigin
+    )
+    //link(
+    //  rel='preload',
+    //  href='assets/fonts/Nunito-VariableFont.woff2',
+    //  type='font/woff2',
+    //  as='font',
+    //  fetchpriority='high',
+    //  crossorigin
+    //)
+    link(rel='preload', href='css/style.css', as='style', fetchpriority='high')
+    //- link(rel='preload', href='assets/images/icons/sprites.svg', as='image', fetchpriority='high')
+    //link(rel='preload', href='js/app.js', as='script', fetchpriority='high')
+
+    block head
+    link(rel='stylesheet', href='css/style.css')
+    link(rel='stylesheet', href='css/swiper.min.css')
+
+    block scripts
+    script(defer, src="https://api-maps.yandex.ru/2.1/?apikey=вашAPI-ключ&lang=ru_RU" type="text/javascript")
+    script(defer, src='js/gsap.js')
+    script(defer, src='js/gsapScroll.js')
+    script(defer, src='js/simplebar.js')
+    script(defer, src='js/swiper.js')
+    script(defer, src='js/app.js')
+
+    noscript
+      style(type="text/css").
+        .simplebar-content-wrapper {
+          scrollbar-width: auto;
+          -ms-overflow-style: auto;
+        }
+
+        .simplebar-content-wrapper::-webkit-scrollbar,
+        .simplebar-hide-scrollbar::-webkit-scrollbar {
+          display: initial;
+          width: initial;
+          height: initial;
+        }
+
+  body
+    include ../components/sprite.pug
+    include ../components/img.pug
+    include ../components/dialog/dialog.pug
+
+    a.visually-hidden(href='#main') Перейти к контенту
+
+    //Шапка
+    block header
+
+    //Основная часть
+    main#main
+      block main
+
+    //Подвал
+    block footer
+
+    //Модальные окна
+    include /modules/widgets/dialogForm/dialogForm
+    include /modules/widgets/dialogForm/dialogForm2
+    include /modules/widgets/thanksDialog/thanksDialog

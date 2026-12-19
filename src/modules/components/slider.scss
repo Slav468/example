@@ -1,0 +1,49 @@
+.slider__default {
+  & .swiper-slide {
+    transition: 300ms ease-in-out;
+    &:hover {
+      transform: scale(1.04) translateY(-3%);
+    }
+
+    @include breakpoint($sm-bp) {
+      padding-inline: 3rem;
+    }
+  }
+  &_controls {
+    width: fit-content;
+    margin: 2.6rem auto 0;
+    display: flex;
+    padding: 0.4rem 0.6rem;
+    align-items: center;
+    gap: 0.8rem;
+    border-radius: 1.6rem;
+    background: var(--onBack, #2e1f22);
+
+    @include breakpoint($sm-bp) {
+      margin: 3rem auto 0;
+    }
+
+    & .slider-btn {
+      width: 2rem;
+      height: 2rem;
+      aspect-ratio: 1/1;
+      background: var(--back, #fff5e3);
+      color: var(--onBack, #2e1f22);
+      border: none;
+      border-radius: 1rem;
+      transition:
+        background,
+        opacity 300ms ease-in-out;
+
+      &:hover {
+        background: var(--back, #fff5e3);
+        fill: var(--onPrimary, #d8bfae);
+        opacity: 0.6;
+      }
+
+      &.prev {
+        transform: scale(-1, 1);
+      }
+    }
+  }
+}

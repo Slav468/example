@@ -1,0 +1,298 @@
+.promo {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1920/974;
+  max-height: 97rem;
+
+  @include breakpoint(1024px) {
+    min-height: 79rem;
+    overflow: hidden;
+  }
+
+  &__back_img.promo__back_img.promo__back_img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 99%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: hard-light, normal;
+  }
+
+  &__line_img {
+    position: absolute;
+    bottom: 0.6rem;
+    left: 0;
+    width: 100%;
+
+    @include breakpoint(768px) {
+      bottom: 0;
+    }
+  }
+
+  &__wrap {
+    width: 100%;
+    margin-inline: auto;
+    position: relative;
+  }
+
+  &__content {
+    position: relative;
+  }
+
+  &__title {
+    padding: 7.5rem 0;
+    @include font-h1;
+
+    @include breakpoint($md-bp) {
+      font-size: 6rem;
+    }
+
+    @include breakpoint($sm-bp) {
+      font-size: 4.8rem;
+      padding: 2.8rem 0 0 1.1rem;
+    }
+
+    & span:nth-of-type(1) {
+      padding-left: 10rem;
+      @include breakpoint($sm-bp) {
+        padding-left: 5.5rem;
+      }
+    }
+
+    & span:nth-of-type(2) {
+      padding-left: 15rem;
+      @include breakpoint($sm-bp) {
+        padding-left: 8rem;
+      }
+    }
+  }
+
+  &__clock {
+    position: absolute;
+    top: 16rem;
+    left: 0.4rem;
+    width: 6.1rem;
+    height: 5.9rem;
+    color: var(--onBack, #2e1f22);
+
+    @include breakpoint($tb-bp) {
+      width: 5rem;
+      height: 5rem;
+      top: 16rem;
+      left: 1.5rem;
+    }
+
+    @include breakpoint($md-bp) {
+      top: 13rem;
+    }
+
+    @include breakpoint($sm-bp) {
+      top: 7rem;
+      left: 1.5rem;
+      width: 4rem;
+      height: 4rem;
+    }
+  }
+
+  &__sticker {
+    position: relative;
+    width: 36.6rem;
+    aspect-ratio: 346/275;
+
+    @include breakpoint($md-bp) {
+      width: 22rem;
+      aspect-ratio: 211/160;
+    }
+
+    &_text {
+      position: absolute;
+      top: 30%;
+      left: 11%;
+      color: var(--back, #fff5e3);
+      text-align: center;
+      transform: rotate(-7.157deg);
+      @include font-h3;
+
+      @include breakpoint($md-bp) {
+        top: 35%;
+        left: 16%;
+        font-size: 2.4rem;
+      }
+
+      @include breakpoint($sm-bp) {
+        left: 14%;
+      }
+    }
+
+    &_img {
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+  }
+
+  &__text {
+    display: flex;
+    gap: 0 2.6rem;
+
+    @include breakpoint($sm-bp) {
+      flex-direction: column-reverse;
+      gap: 19rem;
+    }
+
+    &_wrap {
+      display: flex;
+      flex-direction: column;
+      max-width: 27.2rem;
+
+      @include breakpoint($sm-bp) {
+        height: 100%;
+      }
+    }
+
+    &_1 {
+      padding-top: 0.6rem;
+      color: var(--onBack, #2e1f22);
+      font-family: Neucha;
+      font-size: 4rem;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 100%;
+      text-transform: uppercase;
+
+      @include breakpoint($md-bp) {
+        padding-top: 1rem;
+        font-size: 3rem;
+      }
+
+      @include breakpoint($sm-bp) {
+        font-size: 2.2rem;
+      }
+    }
+
+    &_2 {
+      padding: 1.6rem 0 0 1.8rem;
+      color: var(--onBack, #2e1f22);
+      font-family: Neucha;
+      font-size: 6rem;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 100%;
+      text-transform: uppercase;
+
+      @include breakpoint($md-bp) {
+        font-size: 4rem;
+        padding: 1rem 0 0 1.4rem;
+      }
+
+      @include breakpoint($sm-bp) {
+        font-size: 3.2rem;
+      }
+    }
+
+    &_3 {
+      padding: 0 0 0 1.8rem;
+      color: var(--onBack, #2e1f22);
+      font-family: Neucha;
+      font-size: 3rem;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 146.7%;
+
+      @include breakpoint($md-bp) {
+        font-size: 1.8rem;
+      }
+
+      @include breakpoint($sm-bp) {
+        width: 50%;
+        padding: 1rem 0 0 1.4rem;
+        line-height: 100%;
+      }
+    }
+  }
+
+  &__arrow {
+    position: absolute;
+    top: 57%;
+    left: 44.5%;
+    width: 12.7rem;
+    aspect-ratio: 127/62;
+    z-index: 3;
+
+    @include breakpoint($tb-bp) {
+      left: 42%;
+    }
+
+    @include breakpoint($md-bp) {
+      width: 8rem;
+      top: 69%;
+      left: 45%;
+    }
+
+    @include breakpoint($sm-bp) {
+      top: 32.5%;
+      left: 40.5%;
+      width: 65px;
+      height: 32px;
+      transform: rotate(45deg);
+    }
+  }
+
+  &__leaf {
+    position: absolute;
+    top: 28%;
+    left: 45.7%;
+    width: 7.292vw;
+    max-width: 16rem;
+    aspect-ratio: 140/158;
+    transition: 300ms ease-in-out;
+
+    @include breakpoint($lp-bp) {
+      left: 47%;
+    }
+
+    @include breakpoint($md-bp) {
+      display: none;
+    }
+  }
+
+  &__dish {
+    position: absolute;
+    top: -1%;
+    left: 50.5%;
+    width: 94rem;
+    max-width: 94rem;
+    aspect-ratio: 840/826;
+    z-index: 2;
+
+    @include breakpoint($lp-bp) {
+      left: 50.5%;
+    }
+
+    @include breakpoint($md-bp) {
+      width: 60rem;
+    }
+
+    @include breakpoint($sm-bp) {
+      top: 17rem;
+      left: 38%;
+      width: 44rem;
+    }
+
+    & img {
+      position: relative;
+    }
+  }
+}
+
+.dish_1,
+.dish_2,
+.dish_3,
+.dish_4,
+.dish_5,
+.dish_6 {
+  display: none;
+}
