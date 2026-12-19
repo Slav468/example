@@ -1,0 +1,10 @@
+.about-compare {
+  padding-bottom: 10rem;
+  @include breakpoint($sm-bp) {
+    padding-top: 3rem;
+    padding-bottom: 3.9rem;
+  }
+  &__title {
+    margin-bottom: 2rem;
+  }
+}

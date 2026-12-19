@@ -1,0 +1,96 @@
+.input__wrap {
+  display: inline-block;
+  width: 100%;
+  & .label {
+    padding: 0rem 1rem 0.8rem 1rem;
+    color: var(--onBack, #2e1f22);
+    @include font-h4;
+
+    @include breakpoint($md-bp) {
+      padding: 0rem 1rem 0.4rem 1rem;
+    }
+  }
+
+  & .input {
+    margin-top: 1rem;
+    display: flex;
+    width: 100%;
+    padding: 0.8rem 1.6rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1rem;
+    border-radius: 1.6rem;
+    border: 2px solid var(--hover, #e9d6c4);
+    background: var(--onBack-light, #f3e5d3);
+    color: var(--onBack, #2e1f22);
+    @include font-primary-1;
+
+    @include breakpoint($md-bp) {
+      margin-top: 0.3rem;
+    }
+
+    &:focus-visible,
+    &:focus {
+      border-radius: 1.6rem;
+      border: 2px solid var(--onPrimary, #d8bfae);
+      background: var(--onBack-Secondary, #e8d5c3);
+      outline: none;
+    }
+  }
+
+  & .error {
+    /* padding-inline: 2.4rem; */
+    color: transparent;
+    @include font-primary-3;
+
+    &.error {
+      margin-top: 0.7rem;
+      line-height: 100%;
+    }
+  }
+
+  & .input.invalid + .error {
+    color: var(--error, #ff2f22);
+  }
+}
+
+.textarea__wrap {
+  display: inline-block;
+  width: 100%;
+  & .label {
+    padding: 0rem 1rem 0.8rem 1rem;
+    color: var(--onBack, #2e1f22);
+    @include font-h4;
+  }
+
+  & .textarea {
+    margin-top: 1rem;
+    display: flex;
+    width: 100%;
+    padding: 0.8rem 1.6rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1rem;
+    border-radius: 1.6rem;
+    border: 2px solid var(--hover, #e9d6c4);
+    background: var(--onBack-light, #f3e5d3);
+    color: var(--onBack, #2e1f22);
+    @include font-primary-1;
+
+    &:focus-visible,
+    &:focus {
+      border-radius: 1.6rem;
+      border: 2px solid var(--onPrimary, #d8bfae);
+      background: var(--onBack-Secondary, #e8d5c3);
+      outline: none;
+    }
+  }
+
+  & .error {
+    padding-inline: 2.4rem;
+    color: var(--error, #ff2f22);
+    @include font-primary-3;
+  }
+}

@@ -1,0 +1,22 @@
+.homeSlider
+  .homeSlider__slider.slider__default.swiper
+    .homeSlider__slide.swiper-wrapper
+      a.homeSlider__slide_link.swiper-slide(href="/", aria-label="Упаковка готового фарша с луком и специями")
+        +img-lazy(".homeSlider__slide_img", "assets/images/products/Lanchvil_farsh_s_lukom_face.webp", "")
+      a.homeSlider__slide_link.swiper-slide(href="/", aria-label="Упаковка готового филе индейки в томатном соусе")
+        +img-lazy(".homeSlider__slide_img", "assets/images/products/Lanchvil_farsh_v_tomate_face.webp", "")
+      a.homeSlider__slide_link.swiper-slide(href="/", aria-label="Упаковка готовых куриных голяшек в томатном соусе")
+        +img-lazy(".homeSlider__slide_img", "assets/images/products/Lanchvil_kurinie_golyashki_face.webp", "")
+      a.homeSlider__slide_link.swiper-slide(href="/", aria-label="Упаковка готового фарша с овощами и специями")
+        +img-lazy(".homeSlider__slide_img", "assets/images/products/Lanchvil_farsh_s_ovoshami_face.webp", "")
+      a.homeSlider__slide_link.swiper-slide(href="/", aria-label="Упаковка готовых куриных окорочков запеченых в специях")
+        +img-lazy(".homeSlider__slide_img", "assets/images/products/Lanchvil_kurinie_okorochka_face.webp", "")
+      a.homeSlider__slide_link.swiper-slide(href="/", aria-label="Упаковка готового фарша в томатном соусе")
+        +img-lazy(".homeSlider__slide_img", "assets/images/products/Lanchvil_farsh_v_tomate_face.webp", "")
+    .homeSlider__controls.slider__default_controls
+      button.slider-btn.prev(aria-label="Предыдущий слайд")
+        svg
+          use(href='assets/images/icons/sprites.svg#arrow')
+      button.slider-btn.next(aria-label="Следующий слайд")
+        svg
+          use(href='assets/images/icons/sprites.svg#arrow')

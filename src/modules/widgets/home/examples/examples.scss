@@ -1,0 +1,143 @@
+.examples {
+  &__wrap {
+    padding-top: 8.8rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3.2rem;
+    align-items: center;
+
+    @include breakpoint($sm-bp) {
+      padding-top: 3.8rem;
+      gap: 0.8rem;
+    }
+  }
+
+  &__slider {
+    max-width: 100%;
+  }
+
+  &__title {
+    width: 100%;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    color: var(--onBack, #2e1f22);
+    text-overflow: ellipsis;
+    @include font-h2;
+  }
+
+  &__text {
+    max-width: 108rem;
+    color: var(--onBack, #2e1f22);
+    @include font-primary-1;
+
+    & b {
+      @include font-secondary-1;
+    }
+  }
+
+  &__slide {
+    padding-inline: 0.75rem;
+
+    @include breakpoint($sm-bp) {
+      padding-inline: 0;
+    }
+
+    &:hover {
+      & .examples__slide_img_wrap[data-rotate-type='1'],
+      & .examples__slide_img_wrap[data-rotate-type='3'] {
+        transform: rotate(2deg);
+      }
+
+      & .examples__slide_img {
+        transform: translate(-50%, -50%) rotate(-1.023deg) scale(1.05);
+      }
+
+      & .examples__slide_img_wrap[data-rotate-type='2'] {
+        transform: rotate(-2deg);
+      }
+    }
+
+    &_img_wrap {
+      position: relative;
+      transform: rotate(-1.023deg);
+      transition: 300ms ease-in-out;
+
+      &[data-rotate-type='1'] {
+        margin-top: 7rem;
+        transform: rotate(-2.001deg);
+
+        @include breakpoint($sm-bp) {
+          margin-top: 1rem;
+        }
+      }
+
+      &[data-rotate-type='2'] {
+        margin-top: 1rem;
+        transform: rotate(2.001deg);
+        @include breakpoint($sm-bp) {
+          margin-top: 1rem;
+        }
+      }
+
+      &[data-rotate-type='3'] {
+        margin-top: 4.94rem;
+        transform: rotate(-1.001deg);
+
+        @include breakpoint($sm-bp) {
+          margin-top: 2rem;
+        }
+      }
+    }
+
+    &_img {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) rotate(-1.023deg);
+      width: 95%;
+      height: 95%;
+      border-radius: 1.6rem;
+      transition: 300ms ease-in-out;
+    }
+
+    &_back {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 100%;
+      height: 100%;
+    }
+
+    &_text_wrap {
+      margin-top: 2.4rem;
+      padding-inline: 0.8rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.6rem;
+
+      @include breakpoint($sm-bp) {
+        padding-inline: 0;
+        gap: 1rem;
+      }
+    }
+
+    &_title {
+      @include font-h6;
+    }
+
+    &_text {
+      @include font-primary-1;
+
+      & b {
+        @include font-secondary-1;
+      }
+    }
+  }
+
+  &__controls.examples__controls.examples__controls {
+    margin-top: 3.5rem;
+  }
+}

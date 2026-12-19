@@ -1,0 +1,108 @@
+.contacts {
+  &__header {
+    display: flex;
+    gap: 0.9rem 11.2rem;
+    margin-bottom: 6.4rem;
+
+    @include breakpoint($sm-bp) {
+      flex-direction: column;
+      margin-bottom: 3.2rem;
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6.4rem 3.2rem;
+
+    @include breakpoint($sm-bp) {
+      gap: 3.2rem;
+    }
+
+    & h2 {
+      @include font-h6;
+    }
+
+    & a {
+      color: var(--onBack, #2e1f22);
+
+      &:hover {
+        text-decoration: none;
+      }
+    }
+  }
+
+  &__info {
+    max-width: 51.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+
+    & h2 {
+      padding-left: 3.2rem;
+    }
+
+    &_text {
+      display: flex;
+      gap: 0.8rem;
+
+      &_icon {
+        min-width: 2.4rem;
+        max-width: 2.4rem;
+        height: 2.4rem;
+      }
+
+      &_phone {
+        display: flex;
+        flex-direction: column;
+      }
+    }
+  }
+
+  &__map_1 {
+    max-width: calc(100% - 49.9rem);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+
+    @include breakpoint($md-bp) {
+      max-width: 100%;
+    }
+  }
+
+  &__map_2 {
+    width: 100%;
+  }
+}
+
+#map1 {
+  width: 100%;
+  height: 26.7rem;
+  /* mix-blend-mode: multiply; */
+  /* filter: sepia(30%) hue-rotate(270deg); */
+}
+
+#map2 {
+  /* filter: sepia(30%); */
+  width: 100%;
+  height: 36rem;
+  /* mix-blend-mode: multiply; */
+}
+
+.ymap__wrap {
+  position: relative;
+  border-radius: 1.4rem;
+  overflow: hidden;
+}
+
+/* .ymap__filter {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.2;
+  pointer-events: none;
+  background: #f60;
+} */

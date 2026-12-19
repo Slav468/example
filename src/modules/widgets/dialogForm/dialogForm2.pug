@@ -1,0 +1,29 @@
+dialog.dialog.dialog-form(id="form-2", aria-labelledby="dialog-form-title")
+  .dialog__wrap
+    .dialog__title
+      button.dialog__close.btn.text(data-dialog-close="form-2")
+        +sprite('dialog__close_icon', 'close')
+    .dialog__content
+      .form__form_wrap
+        h2.form__title(id="dialog-form-title") Оставьте запрос2
+        p.form__text Оставьте запрос, и мы вышлем вам актуальный прайс-лист, а также ответим на все вопросы по сотрудничеству!
+        form.form__form
+          label.input__wrap.form__input
+            span.label Имя
+            input.input(type="text" name="name" autocomplete="name" aria-describedby="name-hint")
+            p.error(id="name-hint") Обязательное поле для заполнения
+          label.input__wrap.form__input
+            span.label Телефон
+            input.input(type="tel" name="phone" autocomplete="tel" aria-describedby="tel-hint")
+            p.error(id="tel-hint") Пожалуйста, проверьте правильность введённого номера телефона
+          .form__msg
+            label.textarea__wrap
+              span.label Сообщение
+              textarea.textarea.form__textarea(name="msg" spellcheck="true")
+            button.btn.primary.form__submit(type="submit")
+              | Отправить
+              +sprite("form__submit_icon btn-icon", "arrow")
+          p.form__policy
+            | Нажимая на кнопку отправить вы соглашаетесь с
+            a.form__policy_link(href="/")  Политикой обработки данных.
+      +img-lazy("form__img", "assets/images/form.webp", "")

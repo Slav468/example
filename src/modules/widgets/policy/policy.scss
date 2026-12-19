@@ -1,0 +1,11 @@
+.policy {
+  &__content {
+    & h1 {
+      margin: 3rem 0 6.4rem;
+
+      @include breakpoint($sm-bp) {
+        margin: 1rem 0 2.4rem;
+      }
+    }
+  }
+}

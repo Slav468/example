@@ -1,0 +1,34 @@
+section.buy.main-pd-top
+  .buy__wrap.wrapper
+    .buy__header
+      h1.buy__title Где купить
+      p.buy__text
+        | Заказывайте
+        b  ЛАНЧВИЛЬ
+        |  на удобных маркетплейсах и наслаждайтесь вкусными готовыми блюдами, не выходя из дома. Свежесть, качество и удобство — в одном клике!
+    .buy__filter_wrap(data-simplebar, data-simplebar-auto-hide)
+      .buy__filter
+        a.buy__filter_item.active(href="/")
+          img.buy__filter_item_back(loading="eager", decoding="async", src="assets/images/buttons/button_light.webp", alt="")
+          img.buy__filter_item_hover(loading="eager", decoding="async", src="assets/images/buttons/button_hover.webp", alt="")
+          img.buy__filter_item_active(loading="eager", decoding="async", src="assets/images/buttons/buttondark2.webp", alt="")
+          span.buy__filter_item_label Маркетплейсы
+        a.buy__filter_item(href="/")
+          img.buy__filter_item_back(loading="eager", decoding="async", src="assets/images/buttons/button_light.webp", alt="")
+          img.buy__filter_item_hover(loading="eager", decoding="async", src="assets/images/buttons/button_hover.webp", alt="")
+          img.buy__filter_item_active(loading="eager", decoding="async", src="assets/images/buttons/buttondark2.webp", alt="")
+          span.buy__filter_item_label Москва
+        a.buy__filter_item(href="/")
+          img.buy__filter_item_back(loading="eager", decoding="async", src="assets/images/buttons/button_light.webp", alt="")
+          img.buy__filter_item_hover(loading="eager", decoding="async", src="assets/images/buttons/button_hover.webp", alt="")
+          img.buy__filter_item_active(loading="eager", decoding="async", src="assets/images/buttons/buttondark2.webp", alt="")
+          span.buy__filter_item_label Санкт-Петербург
+    .buy__list
+      a.buy__card(href="/", aria-label="Озон")
+        +img("buy__card_img", "assets/images/buy/ozon.webp", "")
+      a.buy__card(href="/", aria-label="Вайлдбериз")
+        +img("buy__card_img", "assets/images/buy/wb.webp", "")
+      a.buy__card(href="/", aria-label="Яндекс Маркет")
+        +img("buy__card_img", "assets/images/buy/ya.webp", "")
+      a.buy__card(href="/", aria-label="Сбермаркет")
+        +img("buy__card_img", "assets/images/buy/sber.webp", "")

@@ -1,0 +1,312 @@
+.about-info {
+  &__wrap {
+    padding-top: 4rem;
+
+    @include breakpoint($sm-bp) {
+      padding-top: 0.8rem;
+      margin-bottom: 6.4rem;
+    }
+  }
+  &__header {
+    margin-bottom: 8.8rem;
+    display: flex;
+    gap: 0.9rem 11.2rem;
+
+    @include breakpoint($sm-bp) {
+      flex-direction: column;
+      gap: 0.8rem;
+      margin-bottom: 3.2rem;
+    }
+
+    &_title {
+      white-space: nowrap;
+    }
+
+    &_text {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+  }
+
+  &__content {
+    &_title {
+      position: relative;
+      margin-bottom: 4.4rem;
+      padding: 1rem 7.4rem 0;
+      height: 10.6rem;
+      display: inline-flex;
+      align-items: center;
+
+      @include breakpoint($sm-bp) {
+        height: fit-content;
+        padding: 0;
+        text-align: center;
+        margin-bottom: 3rem;
+      }
+
+      & h2 {
+        position: relative;
+        @include breakpoint($sm-bp) {
+          margin-block: 0.8rem;
+        }
+      }
+
+      &_img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: -1;
+
+        @include breakpoint($sm-bp) {
+          height: 100%;
+
+          & img {
+            object-fit: fill;
+          }
+        }
+      }
+    }
+
+    &_text {
+      margin-bottom: 6.4rem;
+      padding-left: 11rem;
+      max-width: 98rem;
+      @include breakpoint($sm-bp) {
+        padding: 0;
+        margin-bottom: 2.4rem;
+      }
+    }
+  }
+
+  &__hr {
+    max-width: 57.7699rem;
+    border: 0.1rem dashed #d8bfae;
+    margin: 0 28rem;
+  }
+
+  &__item {
+    max-width: 110rem;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 6.2rem;
+
+    @include breakpoint($sm-bp) {
+      padding: 0;
+      flex-direction: column-reverse;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    &.reverse {
+      padding-right: 0;
+      flex-direction: row-reverse;
+      justify-self: flex-start;
+
+      @include breakpoint($sm-bp) {
+        padding: 0;
+        flex-direction: column-reverse;
+        justify-content: center;
+        justify-self: center;
+      }
+    }
+
+    &_wrap {
+      max-width: 54rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+
+      @include breakpoint($sm-bp) {
+        gap: 0.2rem;
+      }
+    }
+
+    &_title {
+      color: var(--onBack, #2e1f22);
+      @include font-h6;
+
+      @include breakpoint($sm-bp) {
+        text-align: center;
+      }
+    }
+
+    &_text {
+      @include breakpoint($sm-bp) {
+        text-align: center;
+      }
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+
+    @include breakpoint($sm-bp) {
+      gap: 2.3rem;
+    }
+  }
+
+  &__icon {
+    width: 22rem;
+    height: 22rem;
+    transition: 300ms ease-in-out;
+
+    @include breakpoint($sm-bp) {
+      width: 11.4rem;
+      height: 11.4rem;
+    }
+
+    &:hover {
+      transform: translateY(-4%);
+    }
+  }
+
+  &__target {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    background: rgba(216, 191, 174, 0.7);
+
+    &_wrap {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+
+      @include breakpoint($md-bp) {
+        padding-top: 65.5rem;
+      }
+
+      @include breakpoint($sm-bp) {
+        padding-top: 35.5rem;
+      }
+    }
+
+    &_title {
+      padding-top: 2.4rem;
+      margin-bottom: 9rem;
+      width: 100%;
+
+      @include breakpoint($sm-bp) {
+        margin-bottom: 2.2rem;
+      }
+
+      & h2 {
+        padding-left: 12rem;
+        max-width: 75rem;
+        text-indent: -12rem;
+
+        @include breakpoint($sm-bp) {
+          padding-left: 0;
+          text-indent: 0;
+        }
+      }
+    }
+
+    &_border_top {
+      width: 100%;
+      background: var(--back, #fff5e3);
+    }
+
+    &_content {
+      max-width: 74.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 4.8rem;
+      padding-bottom: 8rem;
+
+      @include breakpoint($sm-bp) {
+        gap: 2.4rem;
+        padding-bottom: 0.8rem;
+      }
+
+      & p {
+        padding-left: 15rem;
+
+        @include breakpoint($sm-bp) {
+          padding-left: 0;
+        }
+      }
+
+      &_logo {
+        max-width: 60.0728rem;
+        max-height: 17.7033rem;
+        margin-bottom: 1rem;
+
+        @include breakpoint($sm-bp) {
+          margin-bottom: 0;
+        }
+      }
+
+      &_img {
+        max-width: 74.4568rem;
+        position: absolute;
+        bottom: 20rem;
+        right: 11.5rem;
+
+        @include breakpoint($md-bp) {
+          width: 90%;
+          bottom: auto;
+          right: auto;
+          top: 0rem;
+          left: 50%;
+          transform: translateX(-50%);
+        }
+      }
+    }
+
+    &_border_bottom {
+      width: 100%;
+      border: none;
+      background: transparent;
+    }
+  }
+
+  &__leaf {
+    position: absolute;
+    top: 82rem;
+    right: 33rem;
+    width: 9.4554rem;
+    height: 10.7052rem;
+
+    @include breakpoint($md-bp) {
+      display: none;
+    }
+  }
+
+  &__dish_1 {
+    position: absolute;
+    top: 56.5rem;
+    right: 0rem;
+    width: 47rem;
+    aspect-ratio: 385/376;
+
+    @include breakpoint($md-bp) {
+      display: none;
+    }
+  }
+  &__dish_2 {
+    position: absolute;
+    top: 99.6rem;
+    right: 0rem;
+    width: 23.8rem;
+    aspect-ratio: 238/447;
+
+    @include breakpoint($md-bp) {
+      display: none;
+    }
+  }
+  &__dish_3 {
+    position: absolute;
+    top: 148rem;
+    right: 0rem;
+    width: 42rem;
+    aspect-ratio: 420/436;
+
+    @include breakpoint($md-bp) {
+      display: none;
+    }
+  }
+}

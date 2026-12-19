@@ -1,0 +1,195 @@
+.btn {
+  --bg: var(--onBack, #2e1f22);
+  height: fit-content;
+  width: fit-content;
+  min-width: 19.9rem;
+  padding: 0.9rem 0.5rem 0.8rem;
+  display: inline-flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0 0.6rem;
+  color: var(--onPrimary, #d8bfae);
+  outline-color: var(--bg);
+  background-color: var(--bg);
+  border: 1px solid var(--bg);
+  border-color: var(--bg);
+  border-radius: 1.4rem;
+  transition: all 300ms ease-in-out;
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+  text-align: center;
+  text-decoration: none;
+  outline: none;
+  @include font-btn-cap-1;
+
+  @include breakpoint($sm-bp) {
+    min-width: 16.4rem;
+    font-size: 1.4rem;
+    line-height: 143%;
+  }
+
+  &:hover {
+    --bg: var(--onPrimary, #d8bfae);
+    color: var(--onBack, #2e1f22);
+  }
+
+  &:active {
+    --bg: var(--onPrimary, #d8bfae);
+    color: var(--back, #fff5e3);
+  }
+
+  &:disabled {
+    --bg: var(--disabled, #8d8180);
+  }
+
+  &:focus-visible {
+    /* outline-offset: 2px;
+    outline: var(--bg) solid 2px; */
+  }
+
+  &.sm {
+    padding: 0.8rem 2.6rem;
+    font-size: 0.875rem;
+    line-height: 143%;
+  }
+
+  &.secondary {
+    --bg: var(--onPrimary, #d8bfae);
+    color: var(--onBack, #2e1f22);
+    min-width: 17.5rem;
+    padding: 0.7rem 3.1rem;
+    gap: 0.8rem;
+    border-radius: 0.8rem;
+
+    &.sm {
+      min-width: 15rem;
+      @include font-secondary-3;
+
+      &:hover {
+        --bg: var(--hover, #e9d6c4);
+      }
+    }
+
+    &:hover {
+      --bg: var(--onBack-Primary, #e4cfbe);
+      color: var(--onBack, #d8bfae);
+    }
+
+    &:active {
+      --bg: var(--back, #fff5e3);
+    }
+
+    &:disabled {
+      --bg: var(--disabled, #8d8180);
+      color: var(--onBack, #2e1f2280);
+    }
+  }
+
+  &.tertiary {
+    --bg: var(--error, #ff2f22);
+    color: var(--border, #fff);
+    min-width: 32.1rem;
+    padding: 0.9rem 2.4rem;
+    gap: 0.8rem;
+    font-size: 1.8rem;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 122%;
+    text-transform: uppercase;
+
+    &:hover {
+      --bg: var(--hoverSecondary, #c01308);
+    }
+
+    &:active {
+      --bg: var(--onBack, #2e1f22);
+    }
+
+    &:disabled {
+      --bg: var(--disabled, #8d8180);
+      color: var(--primaryDark, #ece4df);
+    }
+  }
+
+  & > .btn-icon {
+    width: 3.2rem;
+    height: 3.2rem;
+
+    @include breakpoint($sm-bp) {
+      width: 2.4rem;
+      height: 2.4rem;
+    }
+  }
+
+  &.icon {
+    min-width: fit-content;
+    height: fit-content;
+  }
+
+  &.text {
+    padding: 0;
+    gap: 0.2rem;
+    width: fit-content;
+    height: fit-content;
+    min-width: fit-content;
+    color: var(--onBack, #2e1f22);
+    background: transparent;
+    border: none;
+    @include font-link-3;
+
+    &:hover {
+      color: var(--onPrimary, #d8bfae);
+    }
+
+    &:active {
+      color: var(--onBack, #2e1f22);
+    }
+
+    & span {
+      color: inherit;
+      width: 2.2rem;
+      height: 2.2rem;
+    }
+  }
+}
+
+.btn-img {
+  position: relative;
+  border: none;
+  color: var(--back, #fff5e3);
+  background: transparent;
+
+  &__back,
+  &__hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    object-fit: fill;
+  }
+
+  &__hover {
+    opacity: 0;
+    transition: opacity 300ms ease-in-out;
+  }
+
+  &__label {
+    position: relative;
+    font: var(--font-secondary-3);
+  }
+
+  &:hover > .btn-img__hover {
+    opacity: 1;
+  }
+}
+
+.btn-sm {
+  padding: 12px 14px;
+  font: var(--text-btn-14);
+
+  & svg {
+    padding: 0;
+    width: 20px;
+    height: 20px;
+  }
+}

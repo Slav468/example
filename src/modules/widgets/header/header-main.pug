@@ -1,0 +1,41 @@
+header.header
+  .header__wrap.wrapper
+    button.header__price(data-dialog-open="form")
+      img(loading="eager", decoding="sync", src='assets/images/buttons/buttonred.webp', alt='')
+      img.header__price_hover(loading="eager", decoding="sync", src='assets/images/buttons/buttonred_hover.webp', alt='')
+      span Получить прайс
+    .header__content
+      .header__logo
+        a.header__logo_img(href="/")
+          img(loading="eager", decoding="sync", src="assets/images/logo.webp", alt="Логотип Ланчвиль. Мир занятых гурманов")
+        .header__logo_text
+          p Блюда, полностью готовые к употреблению.
+          p 30 дней хранения Без заморозки и консервантов.
+      nav.header__nav
+        ul.header__list
+          li.header__item
+            a.header__link(href='/')
+              img.header__link_hover(loading="lazy", decoding="async", src='assets/images/buttons/button_hover.webp', alt='')
+              img.header__link_active(loading="lazy", decoding="async", src='assets/images/buttons/button_active.webp', alt='')
+              | О бренде
+          li.header__item
+            a.header__link(href='/')
+              img.header__link_hover(loading="lazy", decoding="async", src='assets/images/buttons/button_hover.webp', alt='')
+              img.header__link_active(loading="lazy", decoding="async", src='assets/images/buttons/button_active.webp', alt='')
+              | Каталог
+          li.header__item
+            a.header__link(href='/')
+              img.header__link_hover(loading="lazy", decoding="async", src='assets/images/buttons/button_hover.webp', alt='')
+              img.header__link_active(loading="lazy", decoding="async", src='assets/images/buttons/button_active.webp', alt='')
+              | Где купить
+          li.header__item
+            a.header__link(href='/')
+              img.header__link_hover(loading="lazy", decoding="async", src='assets/images/buttons/button_hover.webp', alt='')
+              img.header__link_active(loading="lazy", decoding="async", src='assets/images/buttons/button_active.webp', alt='')
+              | Контакты
+      button.burger(aria-label="Мобильное меню", aria-controls="mobile-navigation", aria-expanded="false")
+        svg(viewBox="0 0 100 100")
+          line.line.top(x1="95", x2="5", y1="15", y2="15", stroke="#2E1F22", stroke-width="8", stroke-dasharray="90", stroke-dashoffset="0")
+          line.line.middle(x1="95", x2="15", y1="39", y2="39", stroke="#2E1F22", stroke-width="8", stroke-dasharray="90", stroke-dashoffset="0")
+          line.line.middle2(x1="95", x2="50", y1="62", y2="62", stroke="#2E1F22", stroke-width="8", stroke-dasharray="90", stroke-dashoffset="0")
+          line.line.bottom(x1="95", x2="5", y1="85", y2="85", stroke="#2E1F22", stroke-width="8", stroke-dasharray="90", stroke-dashoffset="0")

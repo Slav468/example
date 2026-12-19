@@ -1,0 +1,105 @@
+.form {
+  &__wrap {
+    padding-top: 17.6rem;
+    display: flex;
+    gap: 1.1rem;
+
+    @include breakpoint($md-bp) {
+      padding-top: 6.2rem;
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+
+  &__title {
+    margin-bottom: 2rem;
+    @include breakpoint($md-bp) {
+      margin-bottom: 1rem;
+    }
+  }
+
+  &__text {
+    max-width: 80%;
+    @include breakpoint($md-bp) {
+      max-width: 100%;
+    }
+  }
+
+  &__form {
+    margin-top: 3rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 2.4rem;
+
+    @include breakpoint($md-bp) {
+      flex-direction: column;
+    }
+
+    &_wrap {
+      min-width: 63%;
+    }
+  }
+
+  &__img {
+    margin-right: -9rem;
+    min-width: 52rem;
+
+    @include breakpoint($md-bp) {
+      margin: 0;
+      min-width: 87%;
+      width: 87%;
+    }
+  }
+
+  &__input {
+    max-width: calc(50% - 1.2rem);
+
+    @include breakpoint($md-bp) {
+      max-width: 100%;
+    }
+  }
+
+  &__msg {
+    width: 100%;
+    margin-top: -2rem;
+    display: flex;
+    align-items: flex-end;
+    gap: 2.4rem;
+
+    @include breakpoint($lp-bp) {
+      margin-top: 0rem;
+    }
+
+    @include breakpoint($sm-bp) {
+      flex-direction: column;
+      margin-top: 0;
+    }
+  }
+
+  &__textarea {
+    height: 12rem;
+    resize: none;
+  }
+
+  &__submit {
+    align-self: flex-end;
+    @include breakpoint($sm-bp) {
+      align-self: flex-start;
+    }
+  }
+
+  &__policy {
+    margin-top: 0.8rem;
+    @include font-primary-3;
+
+    &_link {
+      color: var(--onBack, #2e1f22);
+      transition: color 300ms ease-in-out;
+      @include font-link-3;
+
+      &:hover {
+        color: var(--onBack-dark, #6a3d46);
+      }
+    }
+  }
+}

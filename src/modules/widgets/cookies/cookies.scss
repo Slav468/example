@@ -1,0 +1,128 @@
+.cookies {
+  position: fixed;
+  bottom: -450px;
+  left: 50%;
+  width: 100%;
+  max-width: 129.9rem;
+  display: flex;
+  padding: 1.6rem;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 1.4rem;
+  background: var(--back, #fff5e3);
+  transform: translateX(-50%);
+  box-shadow:
+    12px 10px 30px 0px rgba(74, 32, 32, 0.16),
+    7px 6px 10px 0px rgba(74, 32, 32, 0.25);
+  z-index: 3;
+
+  @include breakpoint($lp-bp) {
+    max-width: 156rem;
+  }
+
+  @include breakpoint($md-bp) {
+    max-width: 90vw;
+    max-width: 90dvw;
+  }
+
+  @include breakpoint($sm-bp) {
+    bottom: -450px;
+    max-width: 34.3rem;
+    padding: 6.2rem 2.4rem 2.4rem;
+    flex-direction: column;
+    align-items: center;
+    gap: 3.2rem;
+  }
+
+  &.hide {
+    display: none;
+  }
+
+  &__img {
+    min-width: 6.8334rem;
+    height: 6.8337rem;
+
+    @include breakpoint($sm-bp) {
+      display: none;
+    }
+
+    &_m {
+      display: none;
+      min-width: 4.7998rem;
+      height: 4.8rem;
+      aspect-ratio: 48/48;
+      @include breakpoint($sm-bp) {
+        display: inline-block;
+      }
+    }
+  }
+  &__content {
+    max-width: 87.7rem;
+    display: flex;
+    align-items: center;
+    gap: 2.4rem;
+    @include breakpoint($sm-bp) {
+      flex-direction: column;
+      margin-right: 0.8rem;
+    }
+  }
+
+  &__title {
+    @include font-h6;
+
+    @include breakpoint($sm-bp) {
+      width: calc(100% - 6.4rem);
+    }
+  }
+
+  &__text {
+    @include font-primary-1;
+
+    &_wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1.6rem;
+
+      @include breakpoint($sm-bp) {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 0.8rem;
+      }
+    }
+  }
+
+  &__btn {
+    display: flex;
+    min-width: 19.2rem;
+    height: 3rem;
+    padding: 0.7rem 1.6rem;
+    justify-content: center;
+    align-items: center;
+    gap: 0.8rem;
+    align-self: flex-end;
+
+    @include breakpoint($sm-bp) {
+      align-self: center;
+    }
+
+    &_icon {
+      width: 1.3916rem;
+      height: 1.3916rem;
+      position: relative;
+    }
+  }
+
+  &__close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    border: none;
+    background: transparent;
+
+    &_icon {
+      width: 1.4rem;
+      height: 1.4rem;
+    }
+  }
+}

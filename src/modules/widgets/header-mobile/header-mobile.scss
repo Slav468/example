@@ -1,0 +1,118 @@
+.header-m {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100vw;
+  width: 100dvw;
+  height: 100vh;
+  height: 100dvh;
+  background: var(--back, #fff5e3);
+  z-index: 99;
+  transform: translateY(-100%);
+  transition: transform 600ms ease-in-out;
+  overflow: hidden;
+
+  &.open {
+    @include breakpoint($sm-bp) {
+      transform: translateY(0%);
+    }
+  }
+
+  &__wrap {
+    height: 100%;
+    padding: 0 2.4rem;
+    display: flex;
+    flex-direction: column;
+    overflow: scroll;
+  }
+
+  &__nav {
+    padding-top: 3rem;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+    list-style-type: none;
+  }
+
+  &__item {
+    display: flex;
+    padding: 0.4rem 0rem 1.6rem;
+    align-items: center;
+    gap: 1rem;
+    border-bottom: 1px solid #d8bfae;
+    @include font-btn-cap-1;
+
+    &:last-of-type {
+      border: none;
+    }
+  }
+
+  &__link {
+    text-decoration: none;
+    color: var(--onBack, #2e1f22);
+    text-align: center;
+    @include font-btn-cap-1;
+  }
+
+  &__text {
+    padding: 2.4rem 0;
+    p {
+      @include font-footnite-1;
+    }
+  }
+
+  &__contacts {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.8rem;
+    @include font-primary-3;
+  }
+
+  &__phone {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    text-decoration: none;
+    @include font-h5;
+
+    &_icon {
+      width: 2.4rem;
+      height: 2.4rem;
+    }
+
+    & span {
+      color: var(--onBack);
+    }
+  }
+
+  &__price {
+    margin: 2.8rem 0 6.8rem;
+    position: relative;
+    display: inline-flex;
+    width: 20.5rem;
+    min-height: 3.6rem;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: var(--border, #fff);
+    background: transparent;
+    border: none;
+
+    & span {
+      position: relative;
+      display: inline-block;
+      @include font-secondary-3;
+    }
+
+    & img {
+      position: absolute;
+      top: 0;
+      object-fit: contain;
+    }
+  }
+}

@@ -1,0 +1,23 @@
+<svg>
+  <symbol id="expand" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22" fill="none">
+    <path d="M7 9L11 13L15 9" stroke="currentcolor" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 18" fill="none">
+    <path d="M6.96706 11.91L9.87706 8.99999L6.96706 6.08999C6.89763 6.02056 6.84255 5.93812 6.80497 5.8474C6.76739 5.75668 6.74805 5.65944 6.74805 5.56124C6.74805 5.46304 6.76739 5.36581 6.80497 5.27508C6.84255 5.18436 6.89763 5.10193 6.96706 5.03249C7.0365 4.96306 7.11893 4.90798 7.20966 4.8704C7.30038 4.83282 7.39761 4.81348 7.49581 4.81348C7.59401 4.81348 7.69125 4.83282 7.78197 4.8704C7.87269 4.90798 7.95513 4.96306 8.02456 5.03249L11.4671 8.47499C11.7596 8.76749 11.7596 9.23999 11.4671 9.53249L8.02456 12.975C7.95518 13.0445 7.87276 13.0997 7.78203 13.1373C7.6913 13.175 7.59404 13.1943 7.49581 13.1943C7.39759 13.1943 7.30032 13.175 7.20959 13.1373C7.11886 13.0997 7.03645 13.0445 6.96706 12.975C6.68206 12.6825 6.67456 12.2025 6.96706 11.91Z" fill="currentcolor"/>
+  </symbol>
+
+  <symbol id="close" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none">
+    <path d="M1 15L15 1" stroke="currentcolor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M15 15L1 1" stroke="currentcolor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="check" viewBox="0 0 12 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M1 7.4562L4.44828 11.5303L11 1.53027" stroke="currentcolor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="cross" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M2 15.5303L16 1.53027" stroke="currentcolor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M16 15.5303L2 1.53027" stroke="currentcolor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>

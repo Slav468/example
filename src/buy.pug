@@ -1,0 +1,20 @@
+extends /modules/layouts/base
+
+block meta
+  - var seotitle = 'Где купить';
+  - var seodescription = 'Описание страницы';
+  - var seokeywords = '';
+
+block head
+  //link(rel='preload', href='assets/images/promo/back.jpg', as='image', fetchpriority='high')
+
+block header
+  include /modules/widgets/header/header
+  include /modules/widgets/header-mobile/header-mobile
+
+block main
+  include /modules/widgets/buy/buy
+  include /modules/widgets/form/form
+
+block footer
+  include /modules/widgets/footer/footer

@@ -1,0 +1,71 @@
+.presentation {
+  &__content {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    padding: 5.8rem 5.8rem 7.9rem 5.8rem;
+
+    @include breakpoint($md-bp) {
+      padding: 1rem;
+      gap: 4rem;
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+
+  &__text {
+    max-width: 74.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+
+    & p {
+      @include font-h4;
+
+      &:first-of-type {
+        margin-bottom: 0.8rem;
+      }
+
+      & b {
+        @include font-h5;
+      }
+    }
+  }
+
+  &__img {
+    max-width: 41.3rem;
+  }
+
+  &__btn {
+    font-family: Nunito;
+    font-size: 1.8rem;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 2.2rem; /* 122.222% */
+    text-transform: uppercase;
+  }
+
+  &__back_1 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 1.6rem;
+    background: #d8bfae;
+    transform: rotate(-0.362deg);
+    z-index: -1;
+  }
+
+  &__back_2 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 1.6rem;
+    border: 2px solid var(--onPrimary, #d8bfae);
+    background: #f6e9d7;
+    z-index: -1;
+  }
+}

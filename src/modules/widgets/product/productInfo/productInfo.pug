@@ -1,0 +1,47 @@
+section.product-info.main-pd-top
+  .product-info__wrap.wrapper
+    h1.product-info__title Фарш готовый с овощами и специями
+    .product-info__preview
+      button.product-info__img_1_btn(data-preview-dialog-open="productPreviewDialog", data-preview-slide="0")
+        +img("product-info__img_1", "assets/images/products/Lanchvil_farsh_s_ovoshami_face.webp", "")
+      button.product-info__img_2_btn(data-preview-dialog-open="productPreviewDialog", data-preview-slide="1")
+        +img-lazy("product-info__img_2", "assets/images/products/Lanchvil_farsh_s_ovoshami_back.webp", "")
+    .product-info__composition
+      p
+        b Готовый фарш с овощами и специями ЛАНЧВИЛЬ —
+        |  универсальный продукт, который легко использовать в повседневной готовке. Он отлично подходит для блинов, пирогов, пирожков, пиццы, буррито, лазаньи
+        |  и картофельных запеканок. Его можно подать с любым гарниром — от риса и гречки до пасты и пюре, а также использовать для горячих бутербродов и мини-макарон. Просто разогрейте — и готово!
+    .product-info__text
+      h3 Состав
+      p Голяшка куриная, лук репчатый, вода питьевая, масло подсолнечное рафинированное, томатная паста, соль, натуральные специи и пряности их экстракты (паприка, чеснок, томаты, горчичное семя желтое, перец черный), сахар, соль, крахмал картофельный, мальтодекстрин, пищевые волокна, ароматизаторы, лимонный сок, краситель красный рисовый.
+      h3 Условия хранения
+      p Хранения: хранить при температуреот 0 °C до +6 °C. После вскрытия упаковки хранить от +2 °C до +6 °C и употребить в течении 48 часов с учетом срока годности.
+      h3 Пищевая ценность в 100 г продукта(средние значения)
+      p Белки-19,3 г, жиры-10,3 г, углеводы-4,3 г.
+      h3
+        |Энергетическая
+        br
+        | ценность (калорийность)
+      p 748 кДж / 179 ккал.
+      h3 Срок годности 30 суток.
+      .product-info__gallery
+        h3 Фото и видео в жизни
+        .swiper.product-info__slider
+          .swiper-wrapper
+            button.product-info__gallery_video.swiper-slide(data-product-dialog-open="productDialog" data-slide="0")
+              +img-lazy("product-info__gallery_video_img", "assets/images/product/video_preview.webp", "")
+              +icon("product-info__gallery_video_play", "assets/images/icons/play.svg#icon")
+            button.product-info__gallery_photo.swiper-slide(data-product-dialog-open="productDialog" data-slide="1")
+              +img-lazy("product-info__gallery_photo_img", "assets/images/product/gallery_photo.webp", "")
+            button.product-info__gallery_photo.swiper-slide(data-product-dialog-open="productDialog" data-slide="2")
+              +img-lazy("product-info__gallery_photo_img", "assets/images/product/gallery_photo.webp", "")
+            button.product-info__gallery_photo.swiper-slide(data-product-dialog-open="productDialog" data-slide="3")
+              +img-lazy("product-info__gallery_photo_img", "assets/images/product/gallery_photo.webp", "")
+          .swiper-scrollbar
+        .product-info__gallery_controls
+          .product-info__gallery_btn.prev
+            svg
+              use(href='assets/images/icons/sprites.svg#arrow')
+          .product-info__gallery_btn.next
+            svg
+              use(href='assets/images/icons/sprites.svg#arrow')

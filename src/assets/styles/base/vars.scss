@@ -1,0 +1,82 @@
+:root {
+  // Gradients
+  --back: #fff5e3;
+  --onBack: #2e1f22;
+  --border: #fff;
+  --surface: #fff;
+
+  --onPrimary: #d8bfae;
+  --primaryDark: #ece4df;
+  --primaryDark: #f6e9d7;
+
+  --error: #ff2f22;
+  --hover: #e9d6c4;
+
+  --clr-product-1: #ee8192;
+  --clr-product-2: #96d548;
+  --clr-product-3: #ffd433;
+  --clr-product-4: #c88f83;
+  --clr-product-5: #ff8629;
+  --clr-product-6: #cb83d8;
+  --clr-product-7: #d8bfae;
+
+  // Margins
+
+  // Paddings
+  --main-pd-top: 27rem;
+  --main-pd-top-2: 15.1rem;
+  /* --wrapper-pd-inl: 240px;
+  --section-pd: 160px;
+  --section-pd-sm: 98px; */
+
+  --brd-btn: 1px solid transparent;
+
+  @include breakpoint($lp-bp) {
+  }
+
+  @include breakpoint($tb-bp) {
+    --wrapper-pd-inl: 4.167vw; // 80px
+  }
+
+  @include breakpoint($sm-bp) {
+    // Paddings
+    --main-pd-top: 13rem;
+    --main-pd-top-2: 8.2rem;
+    /* --wrapper-pd-inl: 4.267vw;
+    --section-pd: 49px;
+    --section-pd-sm: 49px; */
+
+    // Gaps
+
+    // Font Size
+
+    // Font
+    /* --font-h1: var(--font-h1-m);
+    --font-h2: var(--font-h2-m);
+    --font-h3: var(--font-h3-m);
+    --font-h4: var(--font-h4-m);
+    --font-h5: var(--font-h5-m);
+    --font-h6: var(--font-h6-m);
+
+    --font-primary-1: var(--font-primary-1-m);
+    --font-secondary-1: var(--font-secondary-1-m);
+    --font-link-1: var(--font-link-1-m);
+
+    --font-primary-2: var(--font-primary-2-m);
+    --font-secondary-2: var(--font-secondary-2-m);
+    --font-link-2: var(--font-link-2-m);
+
+    --font-primary-3: var(--font-primary-3-m);
+    --font-secondary-3: var(--font-secondary-3-m);
+    --font-link-3: var(--font-link-3-m);
+
+    --font-footnite-1: var(--font-footnite-1-m);
+    --font-footnite-2: var(--font-footnite-2-m);
+    --font-footnite-3: var(--font-footnite-3-m);
+
+    --font-btn-1: var(--font-btn-1-m);
+    --font-btn-2: var(--font-btn-2-m); */
+
+    // Borders
+  }
+}

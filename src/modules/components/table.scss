@@ -1,0 +1,186 @@
+.table {
+  width: fit-content;
+  border-collapse: collapse;
+
+  &__wrap {
+    max-width: 100%;
+    transform: scale(1, -1);
+
+    @include breakpoint($sm-bp) {
+      padding-bottom: 2rem;
+    }
+  }
+
+  &__insert_wrap {
+    padding: 2rem 5rem 0 0;
+    height: fit-content;
+    transform: scale(1, -1);
+  }
+
+  & thead tr {
+    vertical-align: top;
+    background: var(--hover, #e9d6c4);
+
+    & th {
+      padding: 1rem 1rem 1rem 2rem;
+      height: 10.8rem;
+      min-height: 10.8rem;
+      text-align: left;
+      color: var(--onBack, #2e1f22);
+      border: 0.2rem dashed #d8bfae;
+      @include font-secondary-1;
+
+      @include breakpoint($sm-bp) {
+        height: 8rem;
+        min-height: 8rem;
+      }
+    }
+  }
+
+  &__header {
+    &_brand {
+      position: relative;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      &_logo {
+        width: 19.9rem;
+        height: 5.8rem;
+      }
+
+      &_product_1 {
+        position: absolute;
+        top: -2.4rem;
+        right: -5.4rem;
+        width: 13.4872rem;
+        height: 9.4298rem;
+      }
+
+      &_product_2 {
+        position: absolute;
+        top: 0.6rem;
+        right: -0.2rem;
+        width: 13.4872rem;
+        height: 9.4298rem;
+      }
+    }
+  }
+
+  & tbody {
+    & td {
+      padding: 1rem 1rem 1rem 2rem;
+      height: 10.8rem;
+      min-height: 10.8rem;
+      border: 0.2rem dashed #d8bfae;
+      font: normal 500 1.6rem/137.5% 'Nunito';
+    }
+
+    & tr {
+      vertical-align: top;
+      background: var(--back, #fff5e3);
+      &:nth-of-type(2n) {
+        background: var(--primaryLight, #f6e9d7);
+      }
+    }
+  }
+
+  &__cell_primary.table__cell_primary {
+    width: 37.1rem;
+    min-width: 37.1rem;
+    font: normal 800 1.6rem/137.5% 'Nunito';
+  }
+
+  /* Стили ячеек */
+  &__param_cell {
+    &.table__param_cell {
+      width: 256px;
+      padding: 10px 20px;
+      background: var(--hover, #e9d6c4);
+      border: 0.2rem dashed #d8bfae;
+      color: #292524;
+      @include font-secondary-1;
+    }
+
+    &.highlight {
+      border: 0.2rem dashed var(--onPrimary, #d8bfae);
+      background: var(--primaryLight, #f6e9d7);
+    }
+  }
+
+  &__cell {
+    display: flex;
+    gap: 0.9rem;
+
+    &_yes_icon {
+      margin-top: 0.3rem;
+      min-width: 1.8rem;
+      max-width: 1.8rem;
+      min-height: 1.8rem;
+      max-height: 1.8rem;
+      padding: 0.3rem 0.2rem 0.2rem;
+      color: #fff;
+      border-radius: 0.4rem;
+      background: #6fc64d;
+    }
+
+    &_no_icon {
+      margin-top: 0.3rem;
+      min-width: 1.6rem;
+      max-width: 1.6rem;
+      min-height: 1.6rem;
+      max-height: 1.6rem;
+      color: #f00;
+    }
+  }
+
+  /* Скругленные углы для таблицы */
+  & {
+    border-radius: 1.6rem;
+  }
+
+  & thead tr:first-child th:first-child {
+    border-top-left-radius: 1.6rem;
+  }
+
+  & thead tr:first-child th:last-child {
+    border-top-right-radius: 1.6rem;
+  }
+
+  & tbody tr:last-child td:first-child {
+    border-bottom-left-radius: 1.6rem;
+  }
+
+  & tbody tr:last-child td:last-child {
+    border-bottom-right-radius: 1.6rem;
+  }
+
+  & thead tr th {
+    border-top: none;
+  }
+
+  & thead tr th:first-child {
+    border-left: none;
+  }
+
+  & thead tr th:last-child {
+    border-right: none;
+  }
+
+  & tbody tr td:first-child {
+    border-left: none;
+  }
+
+  & tbody tr td:last-child {
+    border-right: none;
+  }
+
+  & tbody tr:last-child td:first-child {
+    border-bottom: none;
+    border-left: none;
+  }
+
+  & tbody tr:last-child td {
+    border-bottom: none;
+    border-right: none;
+  }
+}
